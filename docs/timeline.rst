@@ -3,7 +3,7 @@
 Timeline
 ========
 
-This is the timeline of acquisitions (as at 05-10-2026).
+This is the timeline of acquisitions (as at 26-11-2026).
 
 .. csv-table::
    :header: "Date","Product" 
@@ -224,3 +224,5 @@ This is the timeline of acquisitions (as at 05-10-2026).
    2026-08-17,:ref:`MC6803L-1 Microcomputer/Microprocessor +128 bytes of RAM (MCU/MPU) (MC6803) <MC6803L-1>`
    2026-09-02,:ref:`M6809 Resident Pascal Compiler and Interpreter Users Guide <M6809PASC(D2)>`
    2026-09-02,:ref:`MDOS Linking Loader Reference Manual <M68LLD(D4)>`
+   2026-11-16,:ref:`M6800 Resident MPL Compiler Reference Manual <M68MPLR(D)>`
+   2026-11-26,:ref:`EXBUG Monitor V1.1 <EXBUG_1_1>`

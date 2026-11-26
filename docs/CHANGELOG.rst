@@ -12,13 +12,20 @@ Change Log
 
 Changes to the repository are documented here.
 
-OCT-2026
+NOV-2026
 --------
 
+* Added EXBUG 1.1 to collection
 * Added M6809 Resident Pascal Compiler and Interpreter Users Guide to collection
 * Added MDOS Linking Loader Reference Manual to collection
+* Added M6800 MPL Reference Manual to collecction
+* Added MEX68WW Module to In Transit
+* Added M68SFDU3R(D1) EXORdisk II/II Disk Drive Unit Maintenance Manual to listing
+* Added M68COBO(D) M6800 Resident COBOL Operations Reference Manual to listing
+* Fixed Issue#38 - corrected spelling of label for memory expansion on Basic Options for EXORciser page
 * Bump m2r2 from 1.1.0 to 2.1.0
 * Further restructuring work on build scripts
+* Retro fitting symbols to CHANGELOG back to 2025-10-27
 
 SEP-2026
 --------
@@ -739,13 +746,11 @@ JUL-2026.1
 2025-11-12
 ----------
 
-
 * Added MEX68162(D2) 8K/16K, 1.0Mhz and 2.0MHz Static RAM Module Users Guide to collection
 * Aligned MC6803 ICs
 
 2025-11-11
 ----------
-
 
 * Added M68MM15A Micromodule 15A High Level A/D module to in transit
 * Aligned MC6802NS
@@ -762,13 +767,11 @@ JUL-2026.1
 2025-11-09
 ----------
 
-
 * Aligned EXORset30 ROMs
 * Renamed includes with tabs to "...tabs...."
 
 2025-11-07
 ----------
-
 
 * Aligned Resident Software
 * Aligned NonResident software
@@ -779,19 +782,16 @@ JUL-2026.1
 2025-11-06
 ----------
 
-
 * More manuals aligned
 
 2025-11-05
 ----------
-
 
 * Tidied up temporary area
 * Added M68SETPRC/D1 EXORset Programmer Card to collection
 
 2025-11-04
 ----------
-
 
 * Commenced aligning Manuals
 * Aligned Other Hardware documents
@@ -803,12 +803,10 @@ JUL-2026.1
 2025-11-03
 ----------
 
-
 * Tidied xbuild.py
 
 2025-10-31
 ----------
-
 
 * Included ALL software in db
 * Commenced reformatting some documents to make extra content into notes
@@ -824,7 +822,6 @@ JUL-2026.1
 2025-10-30
 ----------
 
-
 * Added separate storage information to IC table
 * More rich updates
 * Completed adding metadata to documents
@@ -835,7 +832,6 @@ JUL-2026.1
 2025-10-29
 ----------
 
-
 * Added metadata to Manuals
 * Added metadata to General Hardware
 * Added Manuals, Reference and ReferenceCards to DB
@@ -843,7 +839,6 @@ JUL-2026.1
 
 2025-10-28
 ----------
-
 
 * Added MC68B09P 8-Bit Microprocessing Unit to collection
 * Added MC6859L Data Security Device to collection
@@ -862,7 +857,6 @@ JUL-2026.1
 
 2025-10-27
 ----------
-
 
 * Combined ApplicationNotes, EngineeringNotes and Datasheets into Documents tables.
 * Added metadata to all datasheets

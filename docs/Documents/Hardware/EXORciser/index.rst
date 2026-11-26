@@ -64,7 +64,7 @@ Basic Options for EXORciser
     ":ref:`MGD6800DSM <MGD6800DSM>`","MGD6800DSM Data Security Module",""
     
 
-.. rubric:: memory Expansions
+.. rubric:: Memory Expansions
 
 .. csv-table:: 
    :header: "Part Number","Name","Comments"

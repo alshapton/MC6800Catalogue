@@ -15,12 +15,20 @@ The symbols used in the notes are as follows:
 
 Changes to the repository are documented here. 
 
-## OCT-2026
+## NOV-2026
 
+:new: Added EXBUG 1.1 to collection  
 :new: Added M6809 Resident Pascal Compiler and Interpreter Users Guide to collection  
 :new: Added MDOS Linking Loader Reference Manual to collection  
+:new: Added M6800 MPL Reference Manual to collecction  
+:new: Added MEX68WW Module to In Transit  
+:new: Added M68SFDU3R(D1) EXORdisk II/II Disk Drive Unit Maintenance Manual to listing  
+:new: Added M68COBO(D) M6800 Resident COBOL Operations Reference Manual to listing  
+:bug: Fixed Issue#38 - corrected spelling of label for memory expansion on Basic Options for EXORciser page  
+:atom_symbol: Updated .gitignore  
 :atom_symbol: Bump m2r2 from 1.1.0 to 2.1.0  
 :ophiuchus: Further restructuring work on build scripts  
+:ophiuchus: Retro fitting symbols to CHANGELOG back to 2025-10-27    
 
 ## SEP-2026
 
@@ -667,117 +675,117 @@ Changes to the repository are documented here.
 
 ## 2025-11-12
 
-- Added MEX68162(D2) 8K/16K, 1.0Mhz and 2.0MHz Static RAM Module Users Guide to collection
-- Aligned MC6803 ICs
+:new: Added MEX68162(D2) 8K/16K, 1.0Mhz and 2.0MHz Static RAM Module Users Guide to collection  
+:atom_symbol: Aligned MC6803 ICs   
 
 ## 2025-11-11
 
-- Added M68MM15A Micromodule 15A High Level A/D module to in transit
-- Aligned MC6802NS
-- Aligned MC6802 ICs
-- Aligned MC6801
-- Completed 6800 chip creation  from DB
-- Amended build.py to deal with MEK6800 Board
-- Further aligned MC6800 IC documents
-- Amended build.py to correctly write out notes
-- Further aligned MC6800 ICs
-- Updated build.py to correctly deal with "Briefcase" metadata
-- Commenced aligning MC6800 IC documents
+:new: Added M68MM15A Micromodule 15A High Level A/D module to in transit  
+:atom_symbol: Aligned MC6802NS  
+:atom_symbol: Aligned MC6802 ICs  
+:atom_symbol: Aligned MC6801  
+:atom_symbol: Completed 6800 chip creation  from DB  
+:atom_symbol: Amended build.py to deal with MEK6800 Board  
+:atom_symbol: Further aligned MC6800 IC documents  
+:atom_symbol: Amended build.py to correctly write out notes  
+:atom_symbol: Further aligned MC6800 ICs  
+:atom_symbol: Updated build.py to correctly deal with "Briefcase" metadata  
+:atom_symbol: Commenced aligning MC6800 IC documents  
 
 ## 2025-11-09
 
-- Aligned EXORset30 ROMs
-- Renamed includes with tabs to "...tabs...."
+:atom_symbol: Aligned EXORset30 ROMs  
+:atom_symbol: Renamed includes with tabs to "...tabs...."  
 
 ## 2025-11-07
 
-- Aligned Resident Software
-- Aligned NonResident software
-- Aligned ReferenceCards
-- Aligned Reference manuals
-- Completed Manuals alignment
+:atom_symbol: Aligned Resident Software  
+:atom_symbol: Aligned NonResident software  
+:atom_symbol: Aligned ReferenceCards  
+:atom_symbol: Aligned Reference manuals  
+:atom_symbol: Completed Manuals alignment  
 
 ## 2025-11-06
 
-- More manuals aligned
+:atom_symbol: More manuals aligned  
 
 ## 2025-11-05
 
-- Tidied up temporary area
-- Added M68SETPRC/D1 EXORset Programmer Card to collection
+:atom_symbol: Tidied up temporary area  
+:new: Added M68SETPRC/D1 EXORset Programmer Card to collection  
 
 ## 2025-11-04
 
-- Commenced aligning Manuals
-- Aligned Other Hardware documents
-- Aligned EXORCiser Micromodule documents
-- Aligned Hardward/EXORciser documents
-- Added collection view to db
-- Updated Generic documents to be aligned
+:atom_symbol: Commenced aligning Manuals  
+:atom_symbol: Aligned Other Hardware documents  
+:atom_symbol: Aligned EXORCiser Micromodule documents  
+:atom_symbol: Aligned Hardward/EXORciser documents  
+:atom_symbol: Added collection view to db  
+:atom_symbol: Updated Generic documents to be aligned  
 
 ## 2025-11-03
 
-- Tidied xbuild.py
+:atom_symbol: Tidied xbuild.py  
 
 ## 2025-10-31
 
-- Included ALL software in db
-- Commenced reformatting some documents to make extra content into notes
-- Added M68MM12 Micromodule 12 GPIB Interface Module to in transit
-- Aligning documents to allow them to be produced from the database.
-- Further document alignment
-- Included notes into IC db
-- All datasheet format pages now aligned
-- Updated EngineeringNotes formats
-- Added summary total view to database
-- Added NonResident Software to database
+:atom_symbol: Included ALL software in db  
+:atom_symbol: Commenced reformatting some documents to make extra content into notes  
+:new: Added M68MM12 Micromodule 12 GPIB Interface Module to in transit  
+:atom_symbol: Aligning documents to allow them to be produced from the database.  
+:atom_symbol: Further document alignment  
+:atom_symbol: Included notes into IC db  
+:atom_symbol: All datasheet format pages now aligned  
+:atom_symbol: Updated EngineeringNotes formats  
+:atom_symbol: Added summary total view to database  
+:atom_symbol: Added NonResident Software to database  
 
 ## 2025-10-30
 
-- Added separate storage information to IC table
-- More rich updates
-- Completed adding metadata to documents
-- Converting from "print" to console.print as part of the rich migration
-- Clean up of some old debugging code
-- Corrected bug with invalid map link display
+:atom_symbol: Added separate storage information to IC table  
+:atom_symbol: More rich updates  
+:atom_symbol: Completed adding metadata to documents  
+:atom_symbol: Converting from "print" to console.print as part of the rich migration  
+:atom_symbol: Clean up of some old debugging code  
+:atom_symbol: Corrected bug with invalid map link display  
 
 ## 2025-10-29
 
-- Added metadata to Manuals
-- Added metadata to General Hardware
-- Added Manuals, Reference and ReferenceCards to DB
-- Added furthr "rich" formatting functionality
+:atom_symbol: Added metadata to Manuals  
+:atom_symbol: Added metadata to General Hardware  
+:atom_symbol: Added Manuals, Reference and ReferenceCards to DB  
+:atom_symbol: Added furthr "rich" formatting functionality  
 
 ## 2025-10-28
 
-- Added MC68B09P 8-Bit Microprocessing Unit to collection
-- Added MC6859L Data Security Device to collection
-- Added MC6828P Priority Interrupt Controller to collection
-- Added MCM68A10CL 128 x 8-Bit Static Random Access Memory to collection
-- Added MC6854L Advanced Data-Link Controller (ADLC) to collection
-- Added MC68701S Microprocessor Unit to collection
-- Added MC6829 Memory Management Unit (Advance Info) datasheet  to collection
-- Added rich environment
-- Added '-' option to delete the database
-- Correct issue where only 'present' ICs had a parent_number populated
-- Added EXORset information to tables
-- Added carousels to non-chip artefacts
-- Corrected missing folder metadata and improved map creation code.
-- Corrected some dataset invalid locations
+:new: Added MC68B09P 8-Bit Microprocessing Unit to collection  
+:new: Added MC6859L Data Security Device to collection  
+:new: Added MC6828P Priority Interrupt Controller to collection  
+:new: Added MCM68A10CL 128 x 8-Bit Static Random Access Memory to collection  
+:new: Added MC6854L Advanced Data-Link Controller (ADLC) to collection  
+:new: Added MC68701S Microprocessor Unit to collection  
+:new: Added MC6829 Memory Management Unit (Advance Info) datasheet  to collection  
+:atom_symbol: Added rich environment  
+:atom_symbol: Added '-' option to delete the database  
+:atom_symbol: Correct issue where only 'present' ICs had a parent_number populated  
+:atom_symbol: Added EXORset information to tables  
+:atom_symbol: Added carousels to non-chip artefacts  
+:atom_symbol: Corrected missing folder metadata and improved map creation code.  
+:atom_symbol: Corrected some dataset invalid locations  
 
 ## 2025-10-27
 
-- Combined ApplicationNotes, EngineeringNotes and Datasheets into Documents tables.
-- Added metadata to all datasheets
-- Moves MC6889P image to new directory
-- Updated the image path for the MC6889P to reflect its new location within a subdirectory.
-- Fixed further Drawer 0 bug
-- Corrected incorrect problematic metadata
-- Dealt with substitute metadata so as not to make build fall over.
-- Removed ALL @None metadata
-- Finished adding/correcting metadata in ICs.
-- Added MCM6832P to collection
-- Tidying up metadata
+:atom_symbol: Combined ApplicationNotes, EngineeringNotes and Datasheets into Documents tables.  
+:atom_symbol: Added metadata to all datasheets  
+:atom_symbol: Moves MC6889P image to new directory  
+:atom_symbol: Updated the image path for the MC6889P to reflect its new location within a subdirectory.  
+:bug: Fixed further Drawer 0 bug  
+:bug: Corrected incorrect problematic metadata  
+:bug: Dealt with substitute metadata so as not to make build fall over.  
+:atom_symbol: Removed ALL @None metadata  
+:atom_symbol: Finished adding/correcting metadata in ICs.  
+:new: Added MCM6832P to collection  
+:atom_symbol: Tidying up metadata  
 
 ## 2025-10-23
 
