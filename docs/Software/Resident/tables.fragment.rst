@@ -7,6 +7,7 @@
    :widths: 20,80,20 
 
    "|present| :ref:`N/A <EDUCATOR_II_mon>`","EDUCATOR-II Monitor",""
+   "|present| :ref:`N/A <EXBUG_1_1>`","EXBUG Monitor V1.1",""
    "|present| :ref:`N/A <IC26>`","EXORset30 ROM - EXORBUG 1.2 L (IC-26)",""
    "|present| :ref:`N/A <IC27>`","EXORset30 ROM - EXORBUG 1.2 L (IC-27)",""
    "|present| :ref:`N/A <IC22>`","EXORset30 ROM - FDCEXORset 30 (IC-22)",""

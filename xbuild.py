@@ -1787,7 +1787,7 @@ def getICfilename(IC):
 
 
 def rebuild_db(DB):
-    from xbuild_support.admin import do_ADMIN_load_storage
+    from xbuild_support.admin import do_ADMIN_load_reference_data
 
     files = glob.glob('**/*.'+SUFFIX, recursive=True)
     conn = sqlite3.connect(DB)
@@ -1861,7 +1861,10 @@ def rebuild_db(DB):
                             filename            TEXT,        \
                             status              TEXT,        \
                             bigger              TEXT,        \
-                            comments            TEXT         \
+                            comments            TEXT,        \
+                            Level0              TEXT,        \
+                            Level1              TEXT,        \
+                            Level2              TEXT         \
                             );")
     conn.commit()
 
@@ -1966,6 +1969,7 @@ def rebuild_db(DB):
                             name                TEXT,              \
                             description         TEXT               \
                         );")
+    
     cursor_obj.execute("CREATE TABLE IF NOT EXISTS drawers  \
                        (    id INTEGER PRIMARY KEY,                \
                             sb                  TEXT,              \
@@ -1975,6 +1979,14 @@ def rebuild_db(DB):
                         );")
     conn.commit()
 
+    # Create Category Table
+    cursor_obj.execute("CREATE TABLE IF NOT EXISTS category        \
+                       (    id INTEGER PRIMARY KEY,                \
+                            Level0              TEXT,              \
+                            Level1              TEXT,              \
+                            Level2              TEXT               \
+                        );")
+    
     # Clean tables if needed
     cursor_obj.execute("DELETE FROM icimages;")
     cursor_obj.execute("DELETE FROM iclinks;")
@@ -1987,12 +1999,15 @@ def rebuild_db(DB):
     cursor_obj.execute("DELETE FROM carousels;")
 
     cursor_obj.execute("DELETE FROM storage;")
+    cursor_obj.execute("DELETE FROM category;")
 
 
     conn.commit()
 
 
-    do_ADMIN_load_storage(OSSEP,console,DB,XBS,'storage.json')
+    do_ADMIN_load_reference_data(OSSEP,console,DB,XBS,'storage.json')
+    do_ADMIN_load_reference_data(OSSEP,console,DB,XBS,'category.json')
+
 
     # Populate IC LIST from seed file     
     conn.execute("DELETE FROM iclist;")
@@ -2040,6 +2055,10 @@ def rebuild_db(DB):
             status=''
             bigger=''
             comments=''
+            level0 = ''
+            level1 = ''
+            level2 = ''
+                            
             with open(file, 'r') as f:
 
                 prevproductname=''                
@@ -2121,6 +2140,21 @@ def rebuild_db(DB):
                         else:
                             comments=''
 
+                        if "Level0" in metadata:
+                            level0 = metadata_dict["Level0"]
+                        else:
+                            level0=''
+                            
+                        if "Level1" in metadata:
+                            level1 = metadata_dict["Level1"]
+                        else:
+                            level1=''
+
+                        if "Level2" in metadata:
+                            level2 = metadata_dict["Level2"]
+                        else:
+                            level2=''
+
                     if line.startswith('.. _'):
                         tag=line.replace('.. _','').split(':')[0]
                     if line.startswith("====="):
@@ -2145,11 +2179,13 @@ def rebuild_db(DB):
                             if month == 0:
                                 console.print('Invalid month in ' + file + "(" + m + ")",style="warning")
                             converted_date=acquired_date[7:11]+month+acquired_date[0:2]
+                        
             conn.execute("INSERT INTO documents (documenttype,documentid, document, name, acquired_date, \
-                            real_date, tag,notes, location, metadata,filename, status,bigger,comments) \
-                    VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?);",
+                            real_date, tag,notes, location, metadata,filename, status,bigger,comments,\
+                            Level0, Level1, Level2) \
+                    VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?);",
                     (documenttype,documentid, documentid, productname, acquired_date,converted_date,tag,\
-                    notes,location,metadata,file,status,bigger,comments))
+                    notes,location,metadata,file,status,bigger,comments,level0,level1,level2))
             conn.commit()
 
 
@@ -2336,31 +2372,35 @@ def update_chip_info(f):
 
     
 def do_admin_menu(console):
-    from xbuild_support.admin import do_ADMIN_unload_seed,do_ADMIN_unload_storage,do_ADMIN_load_storage,do_ADMIN_chip_storage_report
+    from xbuild_support.admin import do_ADMIN_unload_seed,do_ADMIN_unload_reference_data,do_ADMIN_load_reference_data,do_ADMIN_chip_storage_report
 
     while True:
         cls()
 
         console.print("\t  Admin Menu\n",style="bold black")
         console.print('\tU Unload Seed file ',style="info")
-        console.print('\tS Unload Storage  ',style="info")
-        console.print('\tL Load Storage ',style="info") 
+        console.print('\tN uNload Reference Data  ',style="info")
+        console.print('\tL      Load Storage Reference Data ',style="info") 
+        console.print('\tC      Load Category Reference Data ',style="info") 
         console.print('\tT Chip Storage Report',style="info")       
         console.print('\tD Delete DB',style="danger")
         console.print('\tR Rebuild DB\n',style="info")
 
         console.print('\n\tX Exit',style="info")
-        choicesList=["X","U","D","R","S","L","T"]
+        choicesList=["X","U","D","R","N","L","T"]
         type = Prompt.ask("Enter choice: ",choices=choicesList, default="?", case_sensitive=False,show_choices=False)
         match type:
             case "T"|"t":
                 do_ADMIN_chip_storage_report(OSSEP,console,DB,XBS)
-            case "S"|"s":
-                do_ADMIN_unload_storage(OSSEP,console,DB,XBS,'storage.json')
+            case "n"|"n":
+                do_ADMIN_unload_reference_data(OSSEP,console,DB,XBS,'storage.json',['storage','drawers'])
+                do_ADMIN_unload_reference_data(OSSEP,console,DB,XBS,'category.json',['category'])
             case "L"|"l":
-                do_ADMIN_load_storage(OSSEP,console,DB,XBS,'storage.json')
-                input("Press a key")
-
+                do_ADMIN_load_reference_data(OSSEP,console,DB,XBS,'storage.json')
+                input("Storage Loaded - Press a key")
+            case "C"|"c":
+                do_ADMIN_load_reference_data(OSSEP,console,DB,XBS,'category.json')
+                input("Category Reference Data Loaded - Press a key")                
             case "U"|"u":
                 do_ADMIN_unload_seed(OSSEP,console,DB,XBS,'seed_chips.json')
             case "D":

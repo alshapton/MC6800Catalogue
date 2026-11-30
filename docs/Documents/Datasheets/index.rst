@@ -4,8 +4,7 @@ DataSheets
 ==========
 
 
-Modules
--------
+.. rubric:: Modules
 
 .. csv-table:: 
    :header: "Part","Name","Status","Date","Comments" 

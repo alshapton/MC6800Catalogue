@@ -7,7 +7,7 @@
 MEX68WW Universal Wirewrap Module
 =================================
 
-.. image:: ../../../images/Hardware/EXORciser/MEX68WW.png
+.. image:: ../../../images/Hardware/EXORciser/MEX68WW.jpg
    :width: 400
    :align: center
 
@@ -17,5 +17,5 @@ MEX68WW Universal Wirewrap Module
    :header: "Acquired"
    :widths: auto
 
-   |notpresent|
+   |Present| 28-NOV-2026
 

@@ -21,12 +21,12 @@ def do_ADMIN_chip_storage_report(OSSEP,console,DB,XBS):
             fp.write(outputrow)
 
 
-def do_ADMIN_unload_storage(OSSEP,console,DB,XBS,STORAGE_FILENAME):
+def do_ADMIN_unload_reference_data(OSSEP,console,DB,XBS,FILENAME,tables):
 
     import sqlite3
     import json
 
-    tables = ['storage','drawers']
+    
     data = {}
 
     con = sqlite3.connect(DB)
@@ -38,17 +38,17 @@ def do_ADMIN_unload_storage(OSSEP,console,DB,XBS,STORAGE_FILENAME):
         rows = cursor.fetchall()
         data[table] = rows
 
-    with open(XBS + OSSEP + STORAGE_FILENAME, 'w') as fp:
+    with open(XBS + OSSEP + FILENAME, 'w') as fp:
         json.dump(data, fp, indent=4)
-    x=input("SSS")
 
-def do_ADMIN_load_storage(OSSEP,console,DB,XBS,STORAGE_FILENAME):
+
+def do_ADMIN_load_reference_data(OSSEP,console,DB,XBS,FILENAME):
 
     import sqlite3
     import json
     conn = sqlite3.connect(DB)
 
-    with open(XBS + OSSEP + STORAGE_FILENAME, "r") as file:
+    with open(XBS + OSSEP + FILENAME, "r") as file:
         file_data = json.load(file)
 
     table_names=file_data.keys()
@@ -72,8 +72,6 @@ def do_ADMIN_load_storage(OSSEP,console,DB,XBS,STORAGE_FILENAME):
             statement = f'''INSERT INTO {i} ({columns}) VALUES ({qmarks});'''
             conn.execute(statement, inserttuple)
             conn.commit()
-
-
     return
 
 def extract_seed_chip_info(chip_seed_file,DB):
