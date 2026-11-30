@@ -19,12 +19,14 @@ NOV-2026
 * Added M6809 Resident Pascal Compiler and Interpreter Users Guide to collection
 * Added MDOS Linking Loader Reference Manual to collection
 * Added M6800 MPL Reference Manual to collecction
-* Added MEX68WW Module to In Transit
+* Added MEX68WW Module to collection
 * Added M68SFDU3R(D1) EXORdisk II/II Disk Drive Unit Maintenance Manual to listing
 * Added M68COBO(D) M6800 Resident COBOL Operations Reference Manual to listing
 * Fixed Issue#38 - corrected spelling of label for memory expansion on Basic Options for EXORciser page
+* Updated .gitignore
 * Bump m2r2 from 1.1.0 to 2.1.0
 * Further restructuring work on build scripts
+* Commenced adding facilities to categorise artefacts
 * Retro fitting symbols to CHANGELOG back to 2025-10-27
 
 SEP-2026

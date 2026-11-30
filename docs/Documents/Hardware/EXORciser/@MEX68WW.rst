@@ -17,5 +17,5 @@ MEX68WW Universal Wirewrap Module
    :header: "Acquired"
    :widths: auto
 
-   |intransit|
+   |Present| 28-NOV-2026
 

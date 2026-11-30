@@ -4,4 +4,4 @@
 
 Under Offer
 ===========
-This is the current set of items (as at 26-11-2026) under offer.
+This is the current set of items (as at 29-11-2026) under offer.
