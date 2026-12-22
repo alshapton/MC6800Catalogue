@@ -72,4 +72,11 @@ rst_prolog = """
 .. |punchedcard| 	replace:: :material-regular:`margin;2em;`
 .. |datacartridge| 	replace:: :material-regular:`storage;2em;`
 .. |document| 	replace:: :material-regular:`document_scanner;2em;`
+.. |bug| 	replace:: :material-twotone:`pest_control;2em;sd-text-danger`
+.. |deleted| 	replace:: :material-twotone:`delete;2em;sd-text-danger`
+.. |moved| 	replace:: :material-twotone:`move_down;2em;sd-text-success`
+.. |new| 	replace:: :material-twotone:`control_point_duplicate;2em;sd-text-success`
+.. |technical| 	replace:: :material-twotone:`widgets;2em`
+.. |construction| 	replace:: :material-twotone:`handyman;2em;sd-text-warning`
+.. |updated| 	replace:: :material-twotone:`update;2em;sd-text-info`
 """

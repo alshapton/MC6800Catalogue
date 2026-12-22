@@ -2,6 +2,8 @@
 
 .. _M68EAB1:
 
+.. #Metadata {'Product':'M68EAB1','Name':'ROM Resident Assembler/Editor/BASIC Interpreter Module','Folder':' ', 'DisplayName':'M68EAB1','Level0':'Development Systems','Level1':'Hardware'}
+
 ROM Resident Assembler/Editor/BASIC Interpreter Module
 ======================================================
 

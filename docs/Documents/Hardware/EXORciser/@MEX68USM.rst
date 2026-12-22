@@ -2,6 +2,8 @@
 
 .. _MEX68USM:
 
+.. #Metadata {'Product':'Universal Support Module','Folder':' ', 'DisplayName':'MEX68USM','Level0':'Development Systems','Level1':'EXORciser Options'}
+
 Universal Support Module
 ========================
 

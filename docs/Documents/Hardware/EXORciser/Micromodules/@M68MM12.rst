@@ -2,7 +2,7 @@
 
 .. _M68MM12:
 
-.. #Metadata {'Product':'M68MM12 Micromodule 12 GPIB Interface Module','Folder': 'Hardware'}
+.. #Metadata {'Product':'M68MM12 Micromodule 12 GPIB Interface Module','Folder':'Hardware', 'DisplayName':'M68MM12','Level0':'Development Systems','Level1':'Micromodules'}
 
 M68MM12 Micromodule 12 GPIB Interface Module
 ============================================

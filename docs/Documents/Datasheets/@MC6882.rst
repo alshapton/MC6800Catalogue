@@ -2,7 +2,7 @@
 
 .. _DS-MC6882:
 
-.. #Metadata {'Product':'MC6882 Octal Three-State Buffer/Latch','Folder': ' ','Comments':''}
+.. #Metadata {'Product':'MC6882 Octal Three-State Buffer/Latch','Folder': ' ', 'DisplayName':'MC6882','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'confirminfo'}
 
 MC6882 Octal Three-State Buffer/Latch
 =====================================

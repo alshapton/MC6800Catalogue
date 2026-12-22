@@ -2,6 +2,8 @@
 
 .. _POWER-SUPPLY:
 
+.. #Metadata {'Product':'POWER-SUPPLY','Name':'Power Supply Module','Folder':' ', 'DisplayName':'N/A','Level0':'Development Systems','Level1':'Hardware'}
+
 Power Supply Module
 ===================
 

@@ -2,7 +2,7 @@
 
 .. _DS-M68SAM:
 
-.. #Metadata {'Product':'M6800 Cross Assembler DataSheet','Folder': 'M6800 Microcomputer System Support Products'}
+.. #Metadata {'Product':'M6800 Cross Assembler Datasheet','Folder': 'M6800 Microcomputer System Support Products','Level0':'DataSheets','Level1':'Development Systems','DisplayName':'M68SAM','DocumentStatus':'advanceinfo','ProductionDate':'1975'}
 
 M6800 Cross Assembler DataSheet
 ===============================

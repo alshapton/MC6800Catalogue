@@ -2,6 +2,8 @@
 
 .. _M68MEB1:
 
+.. #Metadata {'Product':'M68MEB1','Name':'Microprocessor Evaluation Board','Folder':' ', 'DisplayName':'M68MEB1','Level0':'Development Systems','Level1':'Hardware'}
+
 Microprocessor Evaluation Board
 ===============================
 

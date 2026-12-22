@@ -2,10 +2,10 @@
 
 .. _DS-MEX6812-1:
 
-.. #Metadata {'Product':'MEX6812-1 2K Static RAM Module','Folder': 'None'}
+.. #Metadata {'Product':'MEX6812-1 2K Static RAM Module Datasheet','Folder': 'None','Level0':'DataSheets','Level1':'Modules','DisplayName':'MEX6812-1','DocumentStatus':'advanceinfo'}
 
-MEX6812-1 2K Static RAM Module
-==============================
+MEX6812-1 2K Static RAM Module Datasheet
+========================================
 
 .. image:: ../../images/DataSheets/DS-MEX6812-1.png
    :width: 400

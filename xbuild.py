@@ -62,7 +62,7 @@ IC_LOCATIONS = 'docs'  + OSSEP + 'Documents'  + OSSEP + 'Hardware'  + OSSEP + 'I
 
 
 
-def convert_changelog():
+def convert_changelog(data):
     import os
     from pathlib import Path
 
@@ -73,6 +73,11 @@ def convert_changelog():
     OSSEP    = os.sep
     SRCFILE  = 'CHANGELOG.md'
     DESTFILE = 'CHANGELOG.rst'
+    INCFILE  = XBS + '!changelog.inc'.replace('!',OSSEP)
+
+    #for icon in data["icons"]:
+    #    if (icon["tag"] == "changelog"):
+    #        print(icon)
 
     with open(SRCFILE, "r", encoding="utf-8") as f:
         markdown_data = f.read()
@@ -86,8 +91,8 @@ def convert_changelog():
     # Post process file
 
     fu.remove_lines_between(DESTFILE, 'Change Log', 'Changes to the repository are documented here.', False)
-
-    fu.replace_line_in_file(DESTFILE, 'Change Log', 'Change Log\n==========\n\n')
+    
+    fu.replace_line_in_file(DESTFILE, 'Change Log', 'Change Log\n==========\n\n\n\n.. include:: ../xbuild_support/changelog.inc')
 
     path = Path(DESTFILE)
     if not path.exists():
@@ -105,7 +110,12 @@ def convert_changelog():
                 # If a second colon is found, perform the replacement
                 if second_colon_index != -1:
                     # Keep the leading ':', add the '*', and append everything after the second ':'
-                    line = "*" + line[second_colon_index+1:]
+                    #line = "*" + line[second_colon_index+1:]
+
+                    for icon in data["icons"]:
+                        if (icon["tag"] == "changelog"):
+                            line = line.replace(icon["mdversion"],icon["icon"]) + '  \n'
+
             
             updated_lines.append(line.replace('\\ :raw-html-m2r:`<br>`',''))
 
@@ -730,7 +740,7 @@ def update_storage(DB):
             
                 c.write('\n    .. csv-table::\n')
                 c.write('       :header-rows: 0\n')
-                cols = get_cols_for_drawer(item['Storage'],item['Drawer'],item['Row'],storage_properties)
+                cols = get_cols_for_drawer(item['Storage'],item['Drawer'],storage_properties)
                 c.write('       :widths: ' + str(cols).replace('[','').replace(']','') +'\n')
                 drawer=item['Drawer']
                 row=0
@@ -738,7 +748,7 @@ def update_storage(DB):
                 first_row = True
             if item['Row'] != row:
                 rowcnt += 1
-                cols = len(get_cols_for_drawer(item['Storage'],item['Drawer'],item['Row'],storage_properties))
+                cols = len(get_cols_for_drawer(item['Storage'],item['Drawer'],storage_properties))
                 if cols == []:  
                     console.print('No columns found for Storage:', item['Storage'], 'Drawer:', item['Drawer'], 'Row:', item['Row'],style="danger")
                     exit()  
@@ -1386,7 +1396,7 @@ def do_collection():
                             if 'None' in str(i['LOCATION']):
                                 print('No folder :'+str(i['LOCATION']))
 
-                    c.write(OUT.replace(',"'+i['DTYPE']+'"\n','\n'))
+                    c.write(OUT.replace(',"'+i['DTYPE']+'"\n','\n').replace(',",','')) # *** INTERIM FIX UNTIL collection.rst is DB-based
                 
         c.write('\n\n')
 
@@ -1864,7 +1874,10 @@ def rebuild_db(DB):
                             comments            TEXT,        \
                             Level0              TEXT,        \
                             Level1              TEXT,        \
-                            Level2              TEXT         \
+                            Level2              TEXT,        \
+                            DisplayName         TEXT,        \
+                            ProductionDate      TEXT,        \
+                            DocumentStatus      TEXT         \
                             );")
     conn.commit()
 
@@ -2058,6 +2071,8 @@ def rebuild_db(DB):
             level0 = ''
             level1 = ''
             level2 = ''
+            displayname = ''
+            productiondate = ''
                             
             with open(file, 'r') as f:
 
@@ -2131,7 +2146,6 @@ def rebuild_db(DB):
 
                         metadataline = line.replace('.. #Metadata ', '').strip()
                         metadata_dict = eval(metadataline)
-                        
                         location = metadata_dict["Folder"]
                         location = location.replace("None",'')
 
@@ -2154,6 +2168,22 @@ def rebuild_db(DB):
                             level2 = metadata_dict["Level2"]
                         else:
                             level2=''
+
+                        if "DisplayName" in metadata:
+                            displayname = metadata_dict["DisplayName"]
+                        else:
+                            displayname=''
+
+                        if "ProductionDate" in metadata:
+                            productiondate = metadata_dict["ProductionDate"]
+                        else:
+                            productiondate=''
+
+                        if "DocumentStatus" in metadata:
+                            documentstatus = metadata_dict["DocumentStatus"]
+                        else:
+                            documentstatus=''
+
 
                     if line.startswith('.. _'):
                         tag=line.replace('.. _','').split(':')[0]
@@ -2182,10 +2212,11 @@ def rebuild_db(DB):
                         
             conn.execute("INSERT INTO documents (documenttype,documentid, document, name, acquired_date, \
                             real_date, tag,notes, location, metadata,filename, status,bigger,comments,\
-                            Level0, Level1, Level2) \
-                    VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?);",
+                            Level0, Level1, Level2, DisplayName, ProductionDate,DocumentStatus) \
+                    VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?);",
                     (documenttype,documentid, documentid, productname, acquired_date,converted_date,tag,\
-                    notes,location,metadata,file,status,bigger,comments,level0,level1,level2))
+                    notes,location,metadata,file,status,bigger,comments,level0,level1,level2,displayname,productiondate,\
+                    documentstatus))
             conn.commit()
 
 
@@ -2484,12 +2515,13 @@ while True:
             output='\nSetting Up icons\n\n'
             console.print(output, style="info")
             mediaincfilename='docs!Software!NonResident!media.inc'.replace('!',OSSEP)
-            setup_icons(OSSEP,XBS,CONFPY,CONVENTIONSFILENAME,mediaincfilename)
+            changelogfilename=XBS + '!changelog.inc'.replace('!',OSSEP)
+            data = setup_icons(OSSEP,XBS,CONFPY,CONVENTIONSFILENAME,mediaincfilename,changelogfilename)
             output='Commencing rebuild of database'
             console.print(output, style="info")
             rebuild_db(DB)
             console.print('Completed rebuild of database',style="info")  
-            convert_changelog()
+            convert_changelog(data)
             console.print('\n\nCHANGELOG converted',style="info")
             console.print('\n\nCommencing updating storage metadata links',style="info")
             rstfiles = glob.glob('**/*.rst', recursive=True)
@@ -2502,13 +2534,23 @@ while True:
             update_storage(DB)
             do_collection()
             do_statistics()
+            console.print('Index Updates:',style="info")
+            do_index_category("DataSheets","DataSheets",DB,XBS,OSSEP,'document_index_key.pre','index.rst')
+            console.print('               DataSheets',style="info")
+            do_index_category("Hardware/Exorciser","Development Systems",DB,XBS,OSSEP,'exorciser_index_post.pre','index.rst')
+            console.print('               Hardware/EXORciser',style="info")
+            console.print('Index Updates complete\n',style="info")
+
             console.print('Collection updated',style="info")
             ANYUNDEROFFER=do_underoffer()
             ANYINTRANSIT=do_in_transit()
             do_index_contents(ANYUNDEROFFER,ANYINTRANSIT)
             console.print('In-Transit updated',style="info")
             do_timeline()
-            console.print('\n\n      Handing control to Sphinx\n\n\n',style="info")
+            import pyfiglet
+            block_text = pyfiglet.figlet_format("Handing control to Sphinx",font='future')
+            console.print('\n\n\n',style="info")
+            console.print(block_text,style="info")
             os.system("make -C docs clean html")
         case "5":
             ic = input("Enter IC to change status: ")

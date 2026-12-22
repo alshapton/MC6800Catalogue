@@ -2,7 +2,7 @@
 
 .. _MC6843:
 
-.. #Metadata {'Product':'Floppy Disk Controller (FDC)','Folder': 'None'}
+.. #Metadata {'Product':'Floppy Disk Controller (FDC)','Folder': 'None', 'DisplayName':'MC6843','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'confirminfo'}
 
 Floppy Disk Controller (FDC)
 ============================

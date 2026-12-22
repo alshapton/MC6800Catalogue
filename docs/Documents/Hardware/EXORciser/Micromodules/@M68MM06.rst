@@ -2,6 +2,8 @@
 
 .. _M68MM06:
 
+.. #Metadata {'Product':'2K Static RAM Module','Folder':' ', 'DisplayName':'M68MM06','Level0':'Development Systems','Level1':'Micromodules'}
+
 2K Static RAM Module
 ====================
 

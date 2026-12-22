@@ -2,7 +2,8 @@
 
 .. _DS-MEX68WW:
 
-.. #Metadata {'Product':'Universal Wirewrap Module','Folder': 'None'}
+.. #Metadata {'Product':'Universal Wirewrap Module','Folder': 'None','Level0':'DataSheets','Level1':'Modules','DisplayName':'MEX68WW','DocumentStatus':'advanceinfo'}
+
 
 Universal Wirewrap Module
 =========================

@@ -2,6 +2,8 @@
 
 .. _BAUD-RATE:
 
+.. #Metadata {'Product':'BAUD-RATE','Name':'BAUD Rate Module','Folder':' ', 'DisplayName':'N/A','Level0':'Development Systems','Level1':'Hardware'}
+
 BAUD Rate Module
 ================
 

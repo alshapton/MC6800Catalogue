@@ -2,7 +2,7 @@
 
 .. _M68SXS10200:
 
-.. #Metadata {'Product':'M68SXS10200 EXORterm 200 Development System 220V','Folder': 'None'}
+.. #Metadata {'Product':'M68SXS10200 EXORterm 200 Development System 220V','Folder':'', 'DisplayName':'M68SXS10200','Level0':'Development Systems','Level1':'Development Systems'}
 
 M68SXS10200 EXORterm 200 Development System 220V
 ================================================

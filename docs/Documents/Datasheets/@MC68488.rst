@@ -2,7 +2,7 @@
 
 .. _MC68488:
 
-.. #Metadata {'Product':'General Purpose Interface Adapter','Folder': 'None'}
+.. #Metadata {'Product':'General Purpose Interface Adapter','Folder': 'None', 'DisplayName':'MC68488','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'confirminfo','ProductionDate':'1983'}
 
 General Purpose Interface Adapter
 =================================

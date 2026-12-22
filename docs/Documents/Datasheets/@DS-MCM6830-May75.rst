@@ -2,7 +2,7 @@
 
 .. _DS-MCM6830-MAY75:
 
-.. #Metadata {'Product':'MCM6830 1024 x 8-Bit Read Only Memory (Advance Information May 1975)','Folder': '<SYSREF>','Comments':''}
+.. #Metadata {'Product':'MCM6830 1024 x 8-Bit Read Only Memory','Folder': '<SYSREF>','DisplayName':'MC6830','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'advanceinfo','ProductionDate':'May 1975','Comments':':ref:`M6800 Systems Reference and Data Sheets <SYSREF>`'}
 
 MCM6830 1024 x 8-Bit Read Only Memory (Advance Information May 1975)
 ====================================================================

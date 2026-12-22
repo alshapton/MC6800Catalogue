@@ -2,6 +2,8 @@
 
 .. _M68BSC1:
 
+.. #Metadata {'Product':'M68BSC1','Name':'Bus System Card','Folder':' ', 'DisplayName':'M68BSC1','Level0':'Development Systems','Level1':'Hardware'}
+
 Bus System Card
 ===============
 

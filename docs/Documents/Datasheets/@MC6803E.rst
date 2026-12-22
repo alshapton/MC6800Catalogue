@@ -2,7 +2,7 @@
 
 .. _MC6803E:
 
-.. #Metadata {'Product':'MC6803E 8-Bit Microprocessor','Folder': 'None'}
+.. #Metadata {'Product':'MC6803E 8-Bit Microprocessor','Folder': 'None', 'DisplayName':'MC6803E','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'advanceinfo'}
 
 MC6803E 8-Bit Microprocessor
 ============================

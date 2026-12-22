@@ -72,6 +72,45 @@ tag  = "conventions"
 name = "document"
 icon = ":material-regular:`document_scanner;2em;`"
 desc = "Part of a larger single document."
-
-
-
+[[icons]]
+tag  = "changelog"
+name = "bug"
+icon = ":material-twotone:`pest_control;2em;sd-text-danger`"
+desc = "Bug Fix"
+mdversion = ":bug:"
+[[icons]]
+tag  = "changelog"
+name = "deleted"
+icon = ":material-twotone:`delete;2em;sd-text-danger`"
+desc = "Deleted artefact"
+mdversion = ":put_litter_in_its_place:"
+[[icons]]
+tag  = "changelog"
+name = "moved"
+icon = ":material-twotone:`move_down;2em;sd-text-success`"
+desc = "Moved artefact(s)"
+mdversion = ":twisted_rightwards_arrows:"
+[[icons]]
+tag  = "changelog"
+name = "new"
+icon = ":material-twotone:`control_point_duplicate;2em;sd-text-success`"
+desc = "New artefact"
+mdversion = ":new:"
+[[icons]]
+tag  = "changelog"
+name = "technical"
+icon = ":material-twotone:`widgets;2em`"
+desc = "Technical Change"
+mdversion = ":atom_symbol:"
+[[icons]]
+tag  = "changelog"
+name = "construction"
+icon = ":material-twotone:`handyman;2em;sd-text-warning`"
+desc = "Under construction"
+mdversion = ":ophiuchus:"
+[[icons]]
+tag  = "changelog"
+name = "updated"
+icon = ":material-twotone:`update;2em;sd-text-info`"
+desc = "Updated"
+mdversion = ":eight_spoked_asterisk:"

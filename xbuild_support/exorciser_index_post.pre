@@ -1,0 +1,24 @@
+
+Although not in scope for the collection, the following EXORcisor add-ons are listed here for completeness:
+
+.. rubric:: MEX3870M/MC3870 Development System
+ 
+The 3870 plug-in module provides the EXORciser or EXORterm user with virtually all of the processing and control power of a 3870 single chip microcomputer.
+
+.. csv-table:: 
+   :header: "Part Number","Name"
+   :widths: 25,40
+
+   "MEX3870M","3270 Emulator including Cross Assembler (EXORciser or EXORterm and Emulator package (Module and Software)"
+   "MEX3870D","Emulator User's Guide"
+
+.. rubric:: MEX141000M MC141000/1200 Development System
+
+The purpose of the 141000/1200 simulator module is to provide an EXORciser or EXORterm based tool for debugging MC141000/1200 application in the actual hardware and software configuration of the user's final system.
+
+.. csv-table:: 
+   :header: "Part Number","Name"
+   :widths: 25,40
+
+   "MEX141000M","141000/1200 Simulator including Cross Assembler (EXORciser or EXORterm) and Simulator Package (Module and Software)"
+   "MEX141000D","141000/1200 User's Guide"

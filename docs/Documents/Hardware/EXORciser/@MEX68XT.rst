@@ -2,7 +2,7 @@
 
 .. _MEX68XT:
 
-.. #Metadata {'Product':'MEX68XT Extender Module','Folder': ' ','Comments':''}
+.. #Metadata {'Product':'MEX68XT Extender Module','Folder':'Hardware','DisplayName':'MEX68XT','Level0':'Development Systems','Level1':'EXORciser Options'}
 
 MEX68XT Extender Module
 =======================

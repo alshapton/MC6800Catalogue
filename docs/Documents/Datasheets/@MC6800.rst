@@ -2,7 +2,7 @@
 
 .. _DS-MC6800:
 
-.. #Metadata {'Product':'8-Bit Microprocessing Unit','Folder': 'None'}
+.. #Metadata {'Product':'8-Bit Microprocessing Unit','Folder': 'None','Level0':'DataSheets','Level1':'Integrated Circuits','ProductionDate':'1984','DocumentStatus':'confirminfo'}
 
 8-Bit Microprocessing Unit
 ==========================

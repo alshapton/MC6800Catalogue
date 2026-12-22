@@ -3,6 +3,7 @@
 .. _DS-MC6802-08-02NS:
 
 .. #Metadata {'Product':'Microprocessor with Clock and Optional RAM (MC6802/MC6808/MC6802NS)','Folder': 'None'}
+.. #Metadata {'Product':'Microprocessor with Clock and Optional RAM (MC6802/MC6808/MC6802NS)','Folder': 'None','DisplayName':'MC6802/MC6808/MC6802NS','Level0':'DataSheets','Level1':'Integrated Circuits','ProductionDate':'1984','DocumentStatus':'confirminfo'}
 
 Microprocessor with Clock and Optional RAM (MC6802/MC6808/MC6802NS)
 ===================================================================

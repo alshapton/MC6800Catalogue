@@ -2,7 +2,7 @@
 
 .. _DS-MC6862:
 
-.. #Metadata {'Product':'MC6862 2400 bps DIGITAL MODEM','Folder': ' ','Comments':''}
+.. #Metadata {'Product':'MC6862 2400 bps Digital Modem','Folder': ' ','DisplayName':'MC6862','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'confirminfo','ProductionDate':'1981','Comments':''}
 
 MC6862 2400 bps Digital Modem
 =============================

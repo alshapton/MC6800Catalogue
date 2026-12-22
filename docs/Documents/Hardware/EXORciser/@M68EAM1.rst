@@ -2,6 +2,8 @@
 
 .. _M68EAM1:
 
+.. #Metadata {'Product':'M68EAM1','Name':'ROM Resident Assembler/Editor Module','Folder':' ', 'DisplayName':'M68EAM1','Level0':'Development Systems','Level1':'Hardware'}
+
 ROM Resident Assembler/Editor Module
 ====================================
 

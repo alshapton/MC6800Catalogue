@@ -2,6 +2,8 @@
 
 .. _M68PPR1:
 
+.. #Metadata {'Product':'M68PPR1','Name':'PDS PROM Programmer','Folder':' ', 'DisplayName':'M68PPR1','Level0':'Development Systems','Level1':'Hardware'}
+
 PDS PROM Programmer
 ===================
 

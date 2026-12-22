@@ -2,7 +2,7 @@
 
 .. _M68SDT:
 
-.. #Metadata {'Product':'Basic Exorciser','Folder': 'None'}
+.. #Metadata {'Product':'Basic Exorciser','Folder': 'None','DisplayName':'M68SDT','Level0':'DataSheets','Level1':'Development Systems','DocumentStatus':'advanceinfo','ProductionDate':'1975'}
 
 Basic Exorciser
 ===============

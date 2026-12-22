@@ -2,6 +2,8 @@
 
 .. _M68MMLC1:
 
+.. #Metadata {'Product':'M68MMLC1','Name':'Micromodule Long Chassis 115V','Folder':' ', 'DisplayName':'M68MMLC1','Level0':'Development Systems','Level1':'Hardware'}
+
 Micromodule Long Chassis 115V
 =============================
 

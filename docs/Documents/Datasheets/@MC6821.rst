@@ -2,7 +2,7 @@
 
 .. _MC6821:
 
-.. #Metadata {'Product':'Peripheral Interface Adapter','Folder': 'None'}
+.. #Metadata {'Product':'Peripheral Interface Adapter','Folder':'None', 'DisplayName':'MC6821','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'confirminfo'}
 
 Peripheral Interface Adapter
 ============================

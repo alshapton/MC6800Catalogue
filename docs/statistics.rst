@@ -3,23 +3,23 @@
 Statistics
 ==========
 
-A set of statistics of known MC6800 artefacts (as at 29-11-2026).
+A set of statistics of known MC6800 artefacts (as at 20-12-2026).
 
 .. csv-table::
    :header: "Document Type","Total","Present","Not Present","In Transit" 
 
    Application Notes,9,1,8,0
    Brochures,23,23,0,0
-   Datasheets,67,21,46,0
+   Datasheets,66,21,45,0
    EngineeringNotes,1,0,1,0
    Generic Documents,10,7,3,0
-   Exorciser Hardware,96,5,90,0
+   Exorciser Hardware,97,6,91,0
    Exorciser Micromodules,31,7,24,0
    Other Hardware,7,3,4,0
    ICs,490,98,392,0
-   Reference Manuals,109,23,86,0
+   Reference Manuals,112,23,89,0
    Reference Documents,7,6,1,0
    Reference Cards,8,8,0,0
    NonResident Software,19,8,11,0
    Resident Software,14,13,1,0
-   TOTAL,891,223,667,0
+   TOTAL,894,224,670,0

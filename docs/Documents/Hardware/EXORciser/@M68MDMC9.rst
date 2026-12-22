@@ -2,6 +2,8 @@
 
 .. _M68MDMC9:
 
+.. #Metadata {'Product':'M68MDMC9','Name':'Display Monitor Cabinet for 9 inch CRT Monitor','Folder':' ', 'DisplayName':'M68MDMC9','Level0':'Development Systems','Level1':'Hardware'}
+
 Display Monitor Cabinet for 9 inch CRT Monitor
 ==============================================
 

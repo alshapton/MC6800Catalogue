@@ -2,7 +2,7 @@
 
 .. _DS-M68ADS1:
 
-.. #Metadata {'Product':'Autonomous Development System Datasheet','Folder': '2'}
+.. #Metadata {'Product':'Autonomous Development System Datasheet','Folder': '2','Level0':'DataSheets','Level1':'Development Systems','DisplayName':'M68ADS1','DocumentStatus':'confirminfo','ProductionDate':'December 1977'}
 
 Autonomous Development System Datasheet
 =======================================

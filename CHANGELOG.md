@@ -15,12 +15,32 @@ The symbols used in the notes are as follows:
 
 Changes to the repository are documented here. 
 
+## DEC-2026
+
+:new: Added EXORdisk II Floppy Disk Controller Module Users Guide to listing
+:new: Added M68SFDRK3(D1) Rack Mounting Kit Installation Instructions to listing  
+:new: Added M68SDT2(S1) Using M6800 EXORciser II Systems to listing  
+:new: Added MEX68SA Systems Analyser to listing  
+:eight_spoked_asterisk: Added new picture to EXORciser II Development System 220V with Dynamic Memory (32K)  
+:eight_spoked_asterisk: Updated M68SDT2 EXORciser II user guide with new pictures  
+:eight_spoked_asterisk:  Moved MEX68WW to correct location  
+:atom_symbol: Converted README file to include icons (Github format -> RST format translation)  
+:atom_symbol: Removed FORSALE category  
+:atom_symbol: Removed deprecated readthedocs yaml file  
+:atom_symbol: Completed retro fitting symbols to CHANGELOG (Commenced JUL-2026 RELEASE)  
+:atom_symbol: Automatically created DataSheets & Development System index pages    
+:atom_symbol: Increased size of icons on CHANGELOG page  
+:atom_symbol: Increased size of font as control handed over to Sphinx (build script)    
+:bug: Corrected location information for M68LLD(D4) MDOS Linking Loader Reference Manual  
+:bug: Corrected typo in name for M6809PASC(D2) M6809 Resident Pascal Compiler and Interpreter Users Guide  
+:bug: Fixed incorrect presence status info for MEX68WW  
+
 ## NOV-2026
 
 :new: Added EXBUG 1.1 to collection  
 :new: Added M6809 Resident Pascal Compiler and Interpreter Users Guide to collection  
 :new: Added MDOS Linking Loader Reference Manual to collection  
-:new: Added M6800 MPL Reference Manual to collecction  
+:new: Added M6800 MPL Reference Manual to collection  
 :new: Added MEX68WW Module to collection   
 :new: Added M68SFDU3R(D1) EXORdisk II/II Disk Drive Unit Maintenance Manual to listing  
 :new: Added M68COBO(D) M6800 Resident COBOL Operations Reference Manual to listing  
@@ -730,9 +750,9 @@ Changes to the repository are documented here.
 
 ## 2025-10-31
 
+:new: Added M68MM12 Micromodule 12 GPIB Interface Module to in transit  
 :atom_symbol: Included ALL software in db  
 :atom_symbol: Commenced reformatting some documents to make extra content into notes  
-:new: Added M68MM12 Micromodule 12 GPIB Interface Module to in transit  
 :atom_symbol: Aligning documents to allow them to be produced from the database.  
 :atom_symbol: Further document alignment  
 :atom_symbol: Included notes into IC db  
@@ -776,885 +796,878 @@ Changes to the repository are documented here.
 
 ## 2025-10-27
 
+:new: Added MCM6832P to collection  
+:bug: Fixed further Drawer 0 bug  
+:bug: Corrected incorrect problematic metadata  
+:bug: Dealt with substitute metadata so as not to make build fall over.  
 :atom_symbol: Combined ApplicationNotes, EngineeringNotes and Datasheets into Documents tables.  
 :atom_symbol: Added metadata to all datasheets  
 :atom_symbol: Moves MC6889P image to new directory  
 :atom_symbol: Updated the image path for the MC6889P to reflect its new location within a subdirectory.  
-:bug: Fixed further Drawer 0 bug  
-:bug: Corrected incorrect problematic metadata  
-:bug: Dealt with substitute metadata so as not to make build fall over.  
 :atom_symbol: Removed ALL @None metadata  
 :atom_symbol: Finished adding/correcting metadata in ICs.  
-:new: Added MCM6832P to collection  
 :atom_symbol: Tidying up metadata  
 
 ## 2025-10-23
 
-- Added metadata to Application Notes
-- Updated metadata collection for application nots to include location (correction)
-- Commenced adding option to find missing/invalid metadata
-- Eliminated "#TBD" metadata from MC8747x IC series
-- Added MC6859L, MC6828P and MC68B21P to in transit
-- Added Programming the 6800 Microprocessor workbook to listing
-- Added MEX68USMUG(D1) MEX68USM Universal Support Module User's Guide to listing
-- Added M68ADS2ASDRM Micromodule/ M68ADS2A Software Development Reference Manual to listing
+:atom_symbol: Added metadata to Application Notes  
+:atom_symbol: Updated metadata collection for application nots to include location (correction)  
+:atom_symbol: Commenced adding option to find missing/invalid metadata  
+:atom_symbol: Eliminated "#TBD" metadata from MC8747x IC series  
+:new:  Added MC6859L, MC6828P and MC68B21P to in transit  
+:new: Added Programming the 6800 Microprocessor workbook to listing  
+:new: Added MEX68USMUG(D1) MEX68USM Universal Support Module User's Guide to listing  
+:new: Added M68ADS2ASDRM Micromodule/ M68ADS2A Software Development Reference Manual to listing  
 
 ## 2025-10-22
 
-- Added MSETLLD(D1) XDOS Linking Loader Reference Manual to listing
-- Added MC6875L M6800 Two-Phase Clock Generator/Driver to collection
-- Added M68SETEDITORM(D1) EXORset EDITOR Reference Manual to listing
-- Added M68XDOS4(S1) Supplement to EXORset XDOS Operating System User's Guide to listing
-- Added M68SETDS35/D1 EXORset DS35 Development System User's Manual to listing
+:new: Added MSETLLD(D1) XDOS Linking Loader Reference Manual to listing  
+:new: Added MC6875L M6800 Two-Phase Clock Generator/Driver to collection  
+:new: Added M68SETEDITORM(D1) EXORset EDITOR Reference Manual to listing  
+:new: Added M68XDOS4(S1) Supplement to EXORset XDOS Operating System User's Guide to listing  
+:new: Added M68SETDS35/D1 EXORset DS35 Development System User's Manual to listing  
 
 ## 2025-10-20
 
-- Added EXORset schematics
-- Added MSETBAS(S1) M6809 BASIC-M Interactive Compiler Supplement to list
-- Added BASCNEWS(D2) BASICNEWS for BASIC-M  to list
-- Added MSET30BAS(D1) M6809 BASIC-M Interactive Compiler User's Guide to list
-- Added functionality to  change to any status on create item
-- Added functionality to Deal with the fact that there may not be an image available
-- Added EXORset User's Guide (Binder set 1 & 2) to listing
-- Added M68SETPRC/D1 EXORset Programmer Card to in transit
+:new: Added EXORset schematics  
+:new: Added MSETBAS(S1) M6809 BASIC-M Interactive Compiler Supplement to list  
+:new: Added BASCNEWS(D2) BASICNEWS for BASIC-M  to list  
+:new: Added MSET30BAS(D1) M6809 BASIC-M Interactive Compiler User's Guide to list  
+:new: Added EXORset User's Guide (Binder set 1 & 2) to listing  
+:new: Added M68SETPRC/D1 EXORset Programmer Card to in transit  
+:atom_symbol: Added functionality to  change to any status on create item  
+:atom_symbol: Added functionality to Deal with the fact that there may not be an image available  
 
 ## 2025-10-17
 
-- Added MSET30(D1) EXORset 30 User's Guide to listing
-- Added MC6801 8-Bit Single-Chip Microcomputer to listing
-- Tidying up of "...../tmp/move" directory for holding materials.
+:new: Added MSET30(D1) EXORset 30 User's Guide to listing  
+:new: Added MC6801 8-Bit Single-Chip Microcomputer to listing  
+:atom_symbol: Tidying up of "...../tmp/move" directory for holding materials  
 
 ## 2025-10-15
 
-- Added  sphinx-hoverxref to requirements.txt to ensure all extensions are loaded for Sphinx
-- Changed MC6829 to in transit
-- Added MC6832 datasheet to list
-- Added MC6832 group
-- Added MCM6832P to in transit
-- Added MC6875L to in transit
-- Added Exorset 30 XDOS OS User’s Guide manual to listing
+:atom_symbol: Added  sphinx-hoverxref to requirements.txt to ensure all extensions are loaded for Sphinx  
+:eight_spoked_asterisk: Changed MC6829 to in transit  
+:new: Added MC6832 datasheet to list  
+:new: Added MC6832 group  
+:new: Added MCM6832P to in transit  
+:new: Added MC6875L to in transit  
+:new: Added Exorset 30 XDOS OS User’s Guide manual to listing  
 
 ## 2025-10-14
 
-- Added MC68B02P to collection
-- Improvements to status change option
-- Removed MC6854L from in transit
-- Removed MC68A10L from in transit
-- Added status change to notpresent for ICs
-- Added M6800 EXORterm 200 Development System Users Guide to list
-- Added MEX6820 I/O Module Supplment M6800 EXORciser User Guide to list
-- Added MC68B03P to collection
-- Added MC68A54P to collection
-- Added MC68B00P to collection
-- Commenced creating "change IC status" option
-- Added MC68701S to in transit
-= Added MC68701U4L-1  to in transit
-- Added MC6854L to in transit
-- Added MC68A10L  to in transit
-- Added M68UCANA Microcomputer Analyzer to list
-- Added M6809 Upgrade Instructions Guide to list
-- Added M6809DB DEbug Module Users Guide to list
-- Added M6809MPU MPU Module Users Guide to list
+:new: Added MC68B02P to collection  
+:new: Added M6800 EXORterm 200 Development System Users Guide to list  
+:new: Added MEX6820 I/O Module Supplment M6800 EXORciser User Guide to list  
+:new: Added MC68B03P to collection  
+:new: Added MC68A54P to collection  
+:new: Added MC68B00P to collection  
+:new: Added M68UCANA Microcomputer Analyzer to list  
+:new: Added M6809 Upgrade Instructions Guide to list  
+:new: Added M6809DB DEbug Module Users Guide to list  
+:new: Added M6809MPU MPU Module Users Guide to list  
+:new: Added MC68701S to in transit  
+:new: Added MC68701U4L-1  to in transit  
+:new: Added MC6854L to in transit  
+:new: Added MC68A10L  to in transit  
+:atom_symbol: Added status change to notpresent for ICs  
+:atom_symbol: Improvements to status change option  
+:eight_spoked_asterisk: Removed MC6854L from in transit  
+:eight_spoked_asterisk: Removed MC68A10L from in transit  
+:ophiuchus: Commenced creating "change IC status" option  
 
 ## 2025-10-04
 
-- Added BASIC Manual (6809) to collection
-- Updating early datasheets
+:new: Added BASIC Manual (6809) to collection  
+:eight_spoked_asterisk: Updating early datasheets  
 
 ## 2025-09-30
 
-- Added Datasheet MC6820 to collection (bigger doc)
-- Added Datasheet MCM6830 to collection (bigger doc)
-- Added Datasheet MC6850 to collection (bigger doc)
-- Added Datasheet MC6860 to collection (bigger doc)
-- Added Datasheet MCM6810 to collection (bigger doc)
+:new: Added Datasheet MC6820 to collection (bigger doc)  
+:new: Added Datasheet MCM6830 to collection (bigger doc)  
+:new: Added Datasheet MC6850 to collection (bigger doc)  
+:new: Added Datasheet MC6860 to collection (bigger doc)  
+:new: Added Datasheet MCM6810 to collection (bigger doc)  
 
 ## 2025-09-29
 
-- Added Advance Information datasheets for MC6800 & MC6820 (larger document) to collection
+:new: Added Advance Information datasheets for MC6800 & MC6820 (larger document) to collection  
 
 ## 2025-09-28
 
-- Added MC6800-Advance-Info-May-1975 to listing/collection
-- Continued checking ICs against titles.
+:new: Added MC6800-Advance-Info-May-1975 to listing/collection  
+:atom_symbol: Continued checking ICs against titles  
 
 ## 2025-09-25
 
-- Added EXORset 30 BASIC-M User's Guide to IN Transit
-- Fixed bug where only ICs were being displayed in in-transit page
-- Devolved functions to subordinate file
-- Commenced creating SQLite DB for all ICs
+:new: Added EXORset 30 BASIC-M User's Guide to IN Transit  
+:bug: Fixed bug where only ICs were being displayed in in-transit page  
+:atom_symbol: Devolved functions to subordinate file  
+:ophiuchus: Commenced creating SQLite DB for all ICs  
 
 ## 2025-09-23
 
-- Tidied up remnants of last change to build script
-- Added MC6801L1 to collection
-- Rearranged most orphan IC images to their own native folders
-- Added MC6845CP to collection
+:atom_symbol: Rearranged most orphan IC images to their own native folders  
+:atom_symbol: Tidied up remnants of last change to build script  
+:new: Added MC6801L1 to collection  
+:new: Added MC6845CP to collection  
 
 ## 2025-09-22
 
-- Added Timeline
-- Added MC68A54P to in transit list
-- Added MC6802P to in transit list
-- Added MC68B02P to in transit list
-- Added MC68B00P to in transit list
-- Added MC6803P to in transit list
-- Added MC68B09CP to in transit list
+:new: Added Timeline  
+:new: Added MC68A54P to in transit list  
+:new: Added MC6802P to in transit list  
+:new: Added MC68B02P to in transit list  
+:new: Added MC68B00P to in transit list  
+:new: Added MC6803P to in transit list  
+:new: Added MC68B09CP to in transit list  
 
 ## 2025-09-18
 
-- Migrated to |advanceinfo| and |confirminfo| tags
+:atom_symbol: Migrated to |advanceinfo| and |confirminfo| tags  
 
 ## 2025-09-17
 
-- Migrated to |notpresent| tag
+:atom_symbol: Migrated to |notpresent| tag  
 
 ## 2025-09-16
 
-- now using |present| and |2ndsource| identifiers
-- Added MC6801L-1 Microcomputer/Microprocessor (MCU/MPU) to in transit list
-- Dealt with transition to intransit icon label
+:atom_symbol: now using |present| and |2ndsource| identifiers  
+:new: Added MC6801L-1 Microcomputer/Microprocessor (MCU/MPU) to in transit list  
+:atom_symbol: Dealt with transition to intransit icon label  
 
 ## 2025-09-15
 
-- Added folder 4 and moved artefacts into it.
+:atom_symbol: Added folder 4 and moved artefacts into it  
 
 ## 2025-09-14
 
-- Further development of symbol icon extraction
-- Only display Under Offer and In Transit pages when there are items in there
-- Updated MC6845CP to in transit
+:atom_symbol: Further development of symbol icon extraction  
+:atom_symbol: Only display Under Offer and In Transit pages when there are items in there  
+:eight_spoked_asterisk: Updated MC6845CP to in transit  
 
 ## 2025-09-13
 
-- Corrected M6846 pre-fragment
+:bug: Corrected M6846 pre-fragment  
 
 ## 2025-09-09
 
-- Corrected duplicated label on map for Briefcase and MEK6800D2
-- Added MCM6830AP-2 1024 x 8-bit ROM +JBUG to collection
-- Added MC6850P Asynchronous Communications Interface Adapter to collection
-- Added SC44204P Microprocessor Unit to collection
-- Fixed bug in single drawer storage locations where incorrect line terminators were used in snippet files
-- Added MEK6800D2 storage to the collection JSON
+:bug: Corrected duplicated label on map for Briefcase and MEK6800D2  
+:new: Added MCM6830AP-2 1024 x 8-bit ROM +JBUG to collection  
+:new: Added MC6850P Asynchronous Communications Interface Adapter to collection  
+:new: Added SC44204P Microprocessor Unit to collection  
+:bug: Fixed bug in single drawer storage locations where incorrect line terminators were used in snippet files  
+:new: Added MEK6800D2 storage to the collection JSON  
 
 ## 2025-09-08
 
-- Added MEK6800D2 to the collection
-- Added MCM6810BJCS to collection
+:new: Added MEK6800D2 to the collection  
+:new: Added MCM6810BJCS to collection  
 
 ## 2025-09-07
 
-- Completely removed last individual index IC entry
-- Added MPU Bus-Compatible 8-Bit D-to-A Converter (MC6890) datasheet and group
-- Added NonInverting Quad Three-State Bus Transceiver (MC6889) datasheet listing
-- Added NonInverting Quad Three-State Bus Transceiver (MC6889) group
+:atom_symbol: Completely removed last individual index IC entry  
+:new: Added MPU Bus-Compatible 8-Bit D-to-A Converter (MC6890) datasheet and group  
+:new: Added NonInverting Quad Three-State Bus Transceiver (MC6889) datasheet listing  
+:new: Added NonInverting Quad Three-State Bus Transceiver (MC6889) group  
 
 ## 2025-09-06
 
-- Added MC6883 Synchronous Address Multiplexer datasheet listing
-- Added MC6885/6/7/8 Hex Three-State Buffer Inverters datasheet listing
-- Added MC6885/6/7/8 Hex Three-State Buffer Inverters groups
+:new: Added MC6883 Synchronous Address Multiplexer datasheet listing  
+:new: Added MC6885/6/7/8 Hex Three-State Buffer Inverters datasheet listing  
+:new: Added MC6885/6/7/8 Hex Three-State Buffer Inverters groups  
 
 ## 2025-09-05
 
-- Added MC6845 CRT Controller (CRTC) datasheet to listing
-- Added MC6846 ROM I/O Timer datasheet to listing
-- Added MC6846 Group
-- Added MC6854 Group
-- Added MC6859 Data Security Device group
-- Added MC6880A Quad Three-State Bus Transceiver listing
-- Added Quad Tri-State Bus Transceiver (MC6880A) group
+:new: Added MC6845 CRT Controller (CRTC) datasheet to listing  
+:new: Added MC6846 ROM I/O Timer datasheet to listing  
+:new: Added MC6846 Group  
+:new: Added MC6854 Group  
+:new: Added MC6859 Data Security Device group  
+:new: Added MC6880A Quad Three-State Bus Transceiver listing  
+:new: Added Quad Tri-State Bus Transceiver (MC6880A) group  
 
 ## 2025-09-04
 
-- Added Floppy Disk Controller (FDC) datasheet to listing
-- Updated some datasheet PDF and image names
-- Added MC6862 2400 bps Digital Modulator group
-- Automatically creating IC index grouping indexes on build
-- Added MC6844 DMAC Datasheet to listing
+:new: Added Floppy Disk Controller (FDC) datasheet to listing  
+:new: Added MC6862 2400 bps Digital Modulator group  
+:new: Added MC6844 DMAC Datasheet to listing  
+:atom_symbol: Automatically creating IC index grouping indexes on build  
+:eight_spoked_asterisk: Updated some datasheet PDF and image names  
 
 ## 2025-09-03
 
-- Added MC6835 CRT Controller (CRTC) datasheet to listing
-- Added MC6835 Group
-- Removed TUI functionality from buildx.py
+:new: Added MC6835 CRT Controller (CRTC) datasheet to listing  
+:new: Added MC6835 Group  
+:atom_symbol: Removed TUI functionality from buildx.py  
 
 ## 2025-09-01
 
-- Added MC6800 datasheet to listing
-- Added MC6822 datasheet to listing
-- Added better MC6828 datasheet to listing
-- Amended build script to correctly handle multiple instances of the same IC and present them in the correct manner in the listing.
-- Added MC6803 group
-- Added MC6803NR group
-- Added 1981 edition of MCM6010 datasheet to lksting and connected correctly
+:new: Added MC6800 datasheet to listing  
+:new: Added MC6822 datasheet to listing  
+:new: Added better MC6828 datasheet to listing  
+:atom_symbol: Amended build script to correctly handle multiple instances of the same IC and present them in the correct manner in the listing  
+:new: Added MC6803 group  
+:new: Added MC6803NR group  
+:new: Added 1981 edition of MCM6010 datasheet to listing and connected correctly  
 
 ## 2025-08-31
 
-- Added MC6859 Data Security Device listing
-- Added MC6882 Octal Three-State Buffer/Latch data sheet listing
-- Updated and corrected icons on datasheet index page
-- Added MC6882BL Octal Three-State Buffer/Latch group
-- Added Microcomputer/Microprocessor (MCU/MPU) (MC6801/MC6803/MC6803NR) listing
-- Added MC6801 Group
+:new: Added MC6859 Data Security Device listing  
+:new: Added MC6882 Octal Three-State Buffer/Latch data sheet listing  
+:new: Added MC6882BL Octal Three-State Buffer/Latch group  
+:new: Added Microcomputer/Microprocessor (MCU/MPU) (MC6801/MC6803/MC6803NR) listing  
+:new: Added MC6801 Group  
+:eight_spoked_asterisk: Updated and corrected icons on datasheet index page  
 
 ## 2025-08-30
 
-- Added MC6855 Serial Direct Memory Access Processor listing (product cancelled)
-- Added MC6862 2400 bps DIGITAL MODEM listin
+:new: Added MC6855 Serial Direct Memory Access Processor listing (product cancelled)  
+:new: Added MC6862 2400 bps DIGITAL MODEM listing  
 
 ## 2025-08-29
 
-- Added MC6852L locations to map
-- Added MC6860L locations to map
-- Added MCM6810BJCS in transit
+:new: Added MC6852L locations to map  
+:new: Added MC6860L locations to map  
+:new: Added MCM6810BJCS in transit  
 
 ## 2025-08-28
 
-- Improvements to packaging info and slight update to 6800 family tree pic
+:atom_symbol: Improvements to packaging info and slight update to 6800 family tree pic  
 
 ## 2025-08-26
 
-- Added MEX68XT Extender Module listing
-- Added EXORset 30 BASIC-M User Guide listing
-- Added EXORset 30 User's Guide listing
-- Added new glossary for IC packaging terms
+:new: Added MEX68XT Extender Module listing  
+:new: Added EXORset 30 BASIC-M User Guide listing  
+:new: Added EXORset 30 User's Guide listing  
+:new: Added new glossary for IC packaging terms  
 
 ## 2025-08-22
 
-- Added EXORset 30 XDOS Assembler User's Guide listing
-- Added EXORSET 30 USER’S GUIDE listing
-- Added EXORSET 30 BASIC-M USER’S GUIDE listing
-- Added MEK68R2 Programmable CRT Video Interface to listing
-- Added JBUG 1.8 to collection
+:new: Added EXORset 30 XDOS Assembler User's Guide listing  
+:new: Added EXORSET 30 USER’S GUIDE listing  
+:new: Added EXORSET 30 BASIC-M USER’S GUIDE listing  
+:new: Added MEK68R2 Programmable CRT Video Interface to listing  
+:new: Added JBUG 1.8 to collection  
 
 ## 2025-08-20
 
-- Added EDUCATOR-II Brochure to the collection
-- Added MEK6800D2 Development board for the 6800 microprocessor in transit
-- Added EDUCATOR-II Brochure to collection
+:new: Added EDUCATOR-II Brochure to the collection  
+:new: Added MEK6800D2 Development board for the 6800 microprocessor in transit  
+:new: Added EDUCATOR-II Brochure to collection  
 
 ## 2025-08-19
 
-- Added M6800 Evaluation Kit II Brochure to collection
-- Completing pdf generation for M6800 Microcomputer System Support Products
-- Added M6800 Evaluation Kit II Brochure PDF scan
+:new: Added M6800 Evaluation Kit II Brochure to collection  
+:atom_symbol: Completing pdf generation for M6800 Microcomputer System Support Products  
+:new: Added M6800 Evaluation Kit II Brochure PDF scan  
 
 ## 2025-08-18
 
-- Corrected incorrect table link on mc6800l duplicate
+:bug: Corrected incorrect table link on mc6800l duplicate  
 
 ## 2025-08-17
 
-- Added functionality to auto generate links to specific drawers in the storage.
-- Updated all links automatically now working.
+:new: Added functionality to auto generate links to specific drawers in the storage  
+:bug: Updated all links automatically now working  
 
 ## 2025-08-15
 
-- Added MC6820 PIA to the collection
-- Added MC6808L to collection
-- First new storage box (#2).
-- Included functionality to deal with additional storage boxes
-- Added additional MC6800L to collection
-- Corrected issues with some placement of ICs in collection
-- Updated image for SC84003L
+:new: Added MC6820 PIA to the collection  
+:new: Added MC6808L to collection  
+:new: Added additional MC6800L to collection  
+:bug: Corrected issues with some placement of ICs in collection  
+:eight_spoked_asterisk: Updated image for SC84003L  
+:atom_symbol: First new storage box (#2)  
+:atom_symbol: Included functionality to deal with additional storage boxes  
 
 ## 2025-08-14
 
-- Added SC84003L (MC6809) 8-Bit Microprocessing Unit to the collection
+:new: Added SC84003L (MC6809) 8-Bit Microprocessing Unit to the collection  
 
 ## 2025-08-13
 
-- Added MC68B09EP to collection
-- Added HD63C09EP 8-Bit Microprocessing Unit Hitachi (Enhanced) to the collection
-- Added final corrected version of MC68701U4S1 to collection
-- Deprecated non-TUI functions  1 and 2 from menu
+:new: Added HD63C09EP 8-Bit Microprocessing Unit Hitachi (Enhanced) to the collection  
+:new: Added final corrected version of MC68701U4S1 to collection  
+:atom_symbol: Deprecated non-TUI functions  1 and 2 from menu  
 
 ## 2025-08-12
 
-- Updated MEX6800 module datasheet to correct typos
-- More coding towards "chaning status" of  a product
+:bug: Updated MEX6800 module datasheet to correct typos  
+:atom_symbol: More coding towards "changing status" of a product  
 
 ## 2025-08-11
 
-- Added M6800 Time Sharing Systems Software Brochure to collection
-- Added M6800 Cross Assembler Data sheet to collection
-- Added MPL Compiler Datasheet to collection
-- Added M6800 Simulator Datasheet to collection
+:new: Added M6800 Time Sharing Systems Software Brochure to collection  
+:new: Added M6800 Cross Assembler Data sheet to collection  
+:new: Added MPL Compiler Datasheet to collection  
+:new: Added M6800 Simulator Datasheet to collection  
 
 ## 2025-08-10
 
-- Initial implementation of TUI function
-- Added MEX6800 MPU Datasheet listing
+:atom_symbol: Initial implementation of TUI function  
+:new: Added MEX6800 MPU Datasheet listing  
 
 ## 2025-08-07
 
-- Updated to commence adding "create new item" feature
-- Completed updates to pre-fragments.
-- Now all ICs have pre-fragments.
-- Initial commit of TUI.
+:eight_spoked_asterisk: Updated to commence adding "create new item" feature  
+:atom_symbol: Completed updates to pre-fragments  (Now all ICs have pre-fragments)  
+:atom_symbol: Initial commit of TUI  
 
 ## 2025-08-06
 
-- Added functionality to add a TOP or BOTTOM to pre-fragment
-NOTE - BOTH concurrently are NOT supported.
-- Completed adding vanilla pre-fragments
+:atom_symbol: Added functionality to add a TOP or BOTTOM to pre-fragment  
+:atom_symbol: Completed adding vanilla pre-fragments  
 
 ## 2025-08-05
 
-- Added base capability to generate/update own IC fragment files
-- Added pre-fragments to MC68701 & MCM6830
-- Initial start of pre-fragment generation
+:new: Added base capability to generate/update own IC fragment files  
+:new: Added pre-fragments to MC68701 & MCM6830  
+:atom_symbol: Initial start of pre-fragment generation  
 
 ## 2025-08-04
 
-- Aligned Acquisition Status data in all items
-- Added MC6808 Group
-- Added MC6808L in transit
-- Added MC6808NS Group
-- Removed MC6840CP from in transit due to shipping error.
-- Added MC6802 Group
-- Added additional M6800L to in transit to replace the M6800L which is destined for the briefcase assembly
-- Added Microprocessor with Clock and Optional RAM MC6802/MC6808/MC6808NS listing
+:new: Aligned Acquisition Status data in all items  
+:new: Added MC6808 Group  
+:new: Added MC6808L in transit  
+:new: Added MC6808NS Group  
+:eight_spoked_asterisk: Removed MC6840CP from in transit due to shipping error.  
+:new: Added MC6802 Group  
+:new: Added additional M6800L to in transit to replace the M6800L which is destined for the briefcase assembly  
+:new: Added Microprocessor with Clock and Optional RAM MC6802/MC6808/MC6808NS listing  
 
 ## 2025-08-03
 
-- Added Documentation Brochure to collection
-- Added MC6803L 8-Bit Microprocessor +128 bytes of RAM in Transit
-- Added MC6840CP Programmable Timer Module (PTM) in Transit
+:new: Added Documentation Brochure to collection  
+:new: Added MC6803L 8-Bit Microprocessor +128 bytes of RAM in Transit  
+:new: Added MC6840CP Programmable Timer Module (PTM) in Transit  
 
 ## 2025-07-30
 
-- Added M6800 Resident Software Brochure to collection
-- Added M6800 Resident Software Datasheet to colection
-- Added M68BASR010 Resident BASIC Interpreter Brochure to collection
-- Added M68FTNR010D Resident FORTRAN Compiler Brochure to collection
-- Added M6800 Software for In-House-Computers Brochure to collection
+:new: Added M6800 Resident Software Brochure to collection  
+:new: Added M6800 Resident Software Datasheet to colection  
+:new: Added M68BASR010 Resident BASIC Interpreter Brochure to collection  
+:new: Added M68FTNR010D Resident FORTRAN Compiler Brochure to collection  
+:new: Added M6800 Software for In-House-Computers Brochure to collection  
 
 ## 2025-07-26
 
-- Corrected bug: Folder 2 (Datasheets) was not showing
+:bug: Folder 2 (Datasheets) was not showing  
 
 ## 2025-07-25
 
-- Corrected typos+ Moved functions to sub-files
-- Added MEX68SA Systems Analyzer Brochure to collection
-- Added MEX68WW/MEX68XT Brochure to collection
-- Added SC84003L (MC6809) 8-Bit Microprocessing Unit to in-transit
-- Added M6800B Evaluation Module II Brochure to collection
-- Added M6800 EXORtape Brochure to collection
-- Added M6800 EXORdisk Brochure to collection
-- Added MEX68PP1 PROM Programmer Module Brochure to collection
-- Added MC6883 Group
-- Added MC68701U4S-1 Microprocessor Unit with 8-bit EPROM In-Transit
-- Added MC6883P Synchronous Address Multiplexer
-- Added MC68B09EP 8-Bit Microprocessing Unit (MC6809E)
-- Added MC68B21P Peripheral Interface Adapter (PIA)
-- Added MEX68WW/MEX68EXT brochure document
-- Added MEXSA System Analyzer Brochure
+:bug: Corrected typos+ Moved functions to sub-files  
+:new: Added MEX68SA Systems Analyzer Brochure to collection  
+:new: Added MEX68WW/MEX68XT Brochure to collection  
+:new: Added SC84003L (MC6809) 8-Bit Microprocessing Unit to in-transit  
+:new: Added M6800B Evaluation Module II Brochure to collection  
+:new: Added M6800 EXORtape Brochure to collection  
+:new: Added M6800 EXORdisk Brochure to collection  
+:new: Added MEX68PP1 PROM Programmer Module Brochure to collection  
+:new: Added MC6883 Group  
+:new: Added MC68701U4S-1 Microprocessor Unit with 8-bit EPROM In-Transit  
+:new: Added MC6883P Synchronous Address Multiplexer  
+:new: Added MC68B09EP 8-Bit Microprocessing Unit (MC6809E)  
+:new: Added MC68B21P Peripheral Interface Adapter (PIA)  
+:new: Added MEX68WW/MEX68EXT brochure document  
+:new: Added MEXSA System Analyzer Brochure  
 
 ## 2025-07-24
 
-- Added MEX68CT MOTEST-1 Component Tester Brochure to collection
+:new: Added MEX68CT MOTEST-1 Component Tester Brochure to collection  
 
 ## 2025-07-23
 
-- Added M6850 ACIA Module Brochure to collection
-- Added MEX6812-1 2K Static RAM Module Datasheet listing
-- Added MEX6815-3 8K Dynamic RAM Module Brochure to collection
-- Added MEX6816-1 16K Dynamic RAM Module Brochure to collection
-- Added MEX6820 Input/Output Module Brochure brochure to collection
-- Updated and renamed utils.py to start stripping functionality out to other support files
+:new: Added M6850 ACIA Module Brochure to collection  
+:new: Added MEX6812-1 2K Static RAM Module Datasheet listing  
+:new: Added MEX6815-3 8K Dynamic RAM Module Brochure to collection  
+:new: Added MEX6816-1 16K Dynamic RAM Module Brochure to collection  
+:new: Added MEX6820 Input/Output Module Brochure brochure to collection  
+:eight_spoked_asterisk: Updated and renamed utils.py to start stripping functionality out to other support files  
 
 ## 2025-07-20
 
-- Added MEX68CT MOTEST (Component Tester) listing
-- Added M68SDT EXORciser brochure to collection
-- Updated Support Systems Folder
+:new: Added MEX68CT MOTEST (Component Tester) listing  
+:new: Added M68SDT EXORciser brochure to collection  
+:eight_spoked_asterisk: Updated Support Systems Folder  
 
 ## 2025-07-18
 
-- Improvements to index generation and tagging
+:atom_symbol: Improvements to index generation and tagging  
 
 ## 2025-07-17
 
-- Further refinements to automatic location population
+:atom_symbol: Further refinements to automatic location population  
 
 ## 2025-07-15
 
-- Improving layout and auto generation of catalog and map
+:atom_symbol: Improving layout and auto generation of catalog and map  
 
 ## 2025-07-11
 
-- Auto created index map
+:atom_symbol: Auto created index map  
 
 ## 2025-07-09
 
-- Updated to continue changes to allow automatic storage population
-- Updated to continue changes to allow collection items to point to their locations on a map.
+:atom_stymbol: Updated to continue changes to allow automatic storage population  
+:atom_symbol: Updated to continue changes to allow collection items to point to their locations on a map  
 
 ## 2025-07-07
 
-- Added MC68488L, MC68488CP to collection
-- Added MC6871A-15 & MC6871A-20 to collection
-- Added MC6844P, MC6844L to collection
-- More movement toward better descriptions in "Collection"
+:new: Added MC68488L, MC68488CP to collection  
+:new: Added MC6871A-15 & MC6871A-20 to collection  
+:new: Added MC6844P, MC6844L to collection  
+:atom_symbol: More movement toward better descriptions in "Collection"  
 
 ## 2025-07-03
 
-- Added confirmed location to collection programmatically
+:new: Added confirmed location to collection programmatically  
 
 ## 2025-07-02
 
-- Improved M68MM01A(D4) image
-- Added M68MM01A(D4) to collection
-- Updated to correct display issues in Transit page
+:atom_symbol: Improved M68MM01A(D4) image  
+:new: Added M68MM01A(D4) to collection  
+:bug: Updated to correct display issues in Transit page  
 
 ## 2025-07-01
 
-- Re-aligned EDUCATOR-II Monitor with othe ROM structures
-- Added M6800 System SUpport products listing
+:bug: Re-aligned EDUCATOR-II Monitor with othe ROM structures  
+:new: Added M6800 System SUpport products listing  
 
 ## 2025-06-28
 
-- Added EXORCiser-II User Guide listing
-- Completed adding remaining EXORset30 ROM listings
+:new: Added EXORCiser-II User Guide listing  
+:atom_symbol: Completed adding remaining EXORset30 ROM listings  
 
 ## 2025-06-27
 
-- Added MC68488 Group
-- Added MC68488CP (in transit)
-- Added MC6844L (in transit)
-- Added MC6844P (in transit)
-- Added MC68488L  (in transit)
-- Added EXORset30 ROMS to listing
-- Added EXORset  ROM 22 code/hex dump to collection
-- Added MC6870/6871 datasheet listing
-- Added MC6871A-20 to collection(in transit)
-- Added MC6871A-15 to collection(in transit)
+:new: Added MC68488 Group  
+:new: Added MC68488CP (in transit)  
+:new: Added MC6844L (in transit)  
+:new: Added MC6844P (in transit)  
+:new: Added MC68488L  (in transit)  
+:new: Added EXORset30 ROMS to listing  
+:new: Added EXORset  ROM 22 code/hex dump to collection  
+:new: Added MC6870/6871 datasheet listing  
+:new: Added MC6871A-20 to collection(in transit)  
+:new: Added MC6871A-15 to collection(in transit)  
 
 ## 2025-06-24
 
-- Added Microprocessor Course notes page
+:new: Added Microprocessor Course notes page  
 
 ## 2025-06-03
 
-- Added MC6860L new in box to collection
-- Added  MC6803E group
-- Added M68MM01A and M68MPLC(D) listing
-- Added MC6860L new in box to collection
+:new: Added MC6860L new in box to collection  
+:new: Added  MC6803E group  
+:new: Added M68MM01A and M68MPLC(D) listing  
+:new: Added MC6860L new in box to collection  
 
 ## 2025-06-02
 
-- Added MC6889P to collection
-- Added MC68A50P to collection
-- Added custom CM/Delco MC6800/MC6801 to collection
-- Added MCM68A30L8 to collection
-- Added new in box MCM6852L to collection
+:new: Added MC6889P to collection  
+:new: Added MC68A50P to collection  
+:new: Added custom CM/Delco MC6800/MC6801 to collection  
+:new: Added MCM68A30L8 to collection  
+:new: Added new in box MCM6852L to collection  
 
 ## 2025-05-29
 
-- Added MC6839 FP ROM listing
-- Added MC6839 FP ROM group
-- Corrected some bugs in utils.py
-- Added MC6809EP to collection
-- Added MC6847P to collection
-- Updated typos with Card Cage carousel
-- Removed redundant items from IC list
+:new: Added MC6839 FP ROM listing  
+:new: Added MC6839 FP ROM group  
+:new: Added MC6809EP to collection  
+:new: Added MC6847P to collection  
+:atom_symbol: Removed redundant items from IC list  
+:bug: Updated typos with Card Cage carousel  
+:bug: Corrected some bugs in utils.py  
 
 ## 2025-05-27
 
-- Added MEX68EXT Module listing
-- Added MC6809 Datasheet listing
-- Added MC6809 IC Group
-- Added MC6809E IC Group and datasheet listing
+:new: Added MEX68EXT Module listing  
+:new: Added MC6809 Datasheet listing  
+:atom_symbol: Added MC6809 IC Group  
+:new: Added MC6809E IC Group and datasheet listing  
 
 ## 2025-05-25
 
-- Added Briefcase chips as well as genericised other storage
+:atom_symbol: Added Briefcase chips as well as genericised other storage  
 
 ## 2025-05-24
 
-- Updated storage properties
-- Added some in-transit items
+:atom_symbol: Updated storage properties  
+:new: Added some in-transit items  
 
 ## 2025-05-22
 
-- Updates to the MC68701 group
-- Added "In Transit" page
-- Added MC6875 Listing
-- Added MC6875 Group
-- Added MC6821 Group
-- Added MC68701U4L Microprocessor Unit with 8-bit EPROM to collection
-- Added MC6821 Datasheet listing
-- Grouped ICs
+:new: Added MC6875 Listing  
+:atom_symbol: Added MC6875 Group  
+:atom_symbol: Added MC6821 Group  
+:new: Added MC68701U4L Microprocessor Unit with 8-bit EPROM to collection  
+:new: Added MC6821 Datasheet listing  
+:atom_symbol: Grouped ICs  
+:atom_symbol: Updates to the MC68701 group  
+:atom_symbol: Added "In Transit" page  
 
 ## 2025-05-20
 
-- Added Resident software to auto index
-- Added Exorset 30 XDOS OS User’s Guide listing
-- Added MEX68USEC 2 MHz User System Evaluation Guide listing
-- Added M6800 M6809 Resident MPL Compiler Reference Manual listing
-- Added Universal Wirewrap Module listing
-- Added MC6852L and MC6860L in transit
-- Added MC6852 Datasheet listing
-- Added MC6852 Group
+:new: Added Resident software to auto index  
+:new: Added Exorset 30 XDOS OS User’s Guide listing  
+:new: Added MEX68USEC 2 MHz User System Evaluation Guide listing  
+:new: Added M6800 M6809 Resident MPL Compiler Reference Manual listing  
+:new: Added Universal Wirewrap Module listing  
+:new: Added MC6852L and MC6860L in transit  
+:new: Added MC6852 Datasheet listing  
+:atom_symbol: Added MC6852 Group  
 
 ## 2025-05-16
 
-- Genericised index buiding further
-- Removed TUI components
-- Corrected Typo in Menu
-- Updated to add Generic documents into auto-index process
+:atom_symbol: Genericised index buiding further  
+:atom_symbol: Removed TUI components  
+:atom_symbol: Updated to add Generic documents into auto-index process  
+:bug: Corrected Typo in Menu  
 
 ## 2025-05-15
 
-- Added MC68B50CP to collection
-- Auto-generated Reference Card index from available documents with locations
+:new: Added MC68B50CP to collection  
+:atom_symbol: Auto-generated Reference Card index from available documents with locations  
 
 ## 2025-05-14
 
-- Improved appearance and functionality of Non-Resident software
-- Added M68MM01B1A Monoboard Microcomputer Module
-- Added MEX68PP3 EROM/PROM Programmer Module
-- Added Listing for M68SDT Datasheet (prelim)
-- Added Listing for M6899 resident Software Datasheet (prelim)
-- Corrected placement of datasheets bug in utils.
+:new: Added M68MM01B1A Monoboard Microcomputer Module  
+:new: Added MEX68PP3 EROM/PROM Programmer Module  
+:new: Added Listing for M68SDT Datasheet (prelim)  
+:new: Added Listing for M6899 resident Software Datasheet (prelim)  
+:atom_symbol: Improved appearance and functionality of Non-Resident software  
+:bug: Corrected placement of datasheets bug in utils.  
 
 ## 2025-05-11
 
-- Added feature to include link to a datasheet
-- Corrected MC68701 labels
-- Moved MC68701U4L to In transit
-- Added MC6800GMCM MPU listing - in transit
-- Added MCM68A30L8 listing - in transit
-- Added MC68B50CP listing - in transit
+:new: Added MC6800GMCM MPU listing - in transit  
+:new: Added MCM68A30L8 listing - in transit  
+:new: Added MC68B50CP listing - in transit  
+:new: Added feature to include link to a datasheet  
+:new: Moved MC68701U4L to In transit  
+:bug: Corrected MC68701 labels  
 
 ## 2025-05-10
 
-- Added MC6829 Group
-- Added MC68701U4 listing and datasheet listing
-- Added MC6829 Group
-- Completed create group from index fragment
-- Filled out MC6850 group using new tooling
+:new: Added MC6829 Group  
+:new: Added MC68701U4 listing and datasheet listing  
+:new: Added MC6829 Group  
+:atom_symbol: Completed create group from index fragment  
+:atom_symbol: Filled out MC6850 group using new tooling  
 
 ## 2025-05-09
 
-- Initial new function for creating new IC groups
-- corrected small issue in MC6844 fragment
-- Added MC68B44L
-- Completed MC6844 group
+:new: Added MC68B44L  
+:atom_symbol: Initial new function for creating new IC groups  
+:atom_symbol: Completed MC6844 group  
+:bug: Corrected small issue in MC6844 fragment  
 
 ## 2025-05-08
 
-- Added MC68B00L and MC68B00S to the collection
-- Added MCM68B10P to the collection
-- Created 3rd Drawer in Storage Box 1
-- Grouped MC6845*
-- Added MC68701 group
-- Added MC68701CL-1 to collection
-- Cleaned up utils.py
-- Added MC6847T1 listing
-- Grouped MC6841*
-- Added MC6847 Group
-- Grouped MC6844*
-- Grouped MCM6830*
+:new: Added MC68B00L and MC68B00S to the collection  
+:new: Added MCM68B10P to the collection  
+:new: Added MC6847T1 listing  
+:new: Added MC68701CL-1 to collection  
+:atom_symbol: Created 3rd Drawer in Storage Box 1  
+:atom_symbol: Grouped MC6845*  
+:atom_symbol: Cleaned up utils.py  
+:atom_symbol: Added MC68701 group  
+:atom_symbol: Grouped MC6841*  
+:atom_symbol: Added MC6847 Group  
+:atom_symbol: Grouped MC6844*  
+:atom_symbol: Grouped MCM6830*  
 
 ## 2025-05-07
 
-- Converted many multi-image pages to carousels
-- Added automatic carousel generation code including multi-carousels
+:atom_symbol: Converted many multi-image pages to carousels  
+:atom_symbol: Added automatic carousel generation code including multi-carousels  
 
 ## 2025-05-05
 
-- Improved a few image quality issues
-- Added more Micromodule 4A images  and changed to carousel
-- Added more Micromodule 1 images  and introdiced carousel
-- Added Micromodule 17 and introduced carousel for multiple images
-- Converted Development Systems page to use tabs
+:new: Added more Micromodule 4A images  and changed to carousel  
+:new: Added more Micromodule 1 images  and introdiced carousel  
+:new: Added Micromodule 17 and introduced carousel for multiple images  
+:atom_symbol: Converted Development Systems page to use tabs  
+:atom_symbol: Improved a few image quality issues  
 
 ## 2025-05-03
 
-- Added MC68701 datasheet listing
-- Added AN906A/D  Self-Programming the MC68701 and the MC68701U4 Application Note listing
-- EXORset 30 XDOS Editor User's Manual
-- Fixed "no-links" bug in utils.py
-- Added MEX6801EVM1 Evaluation Module User's Guide listing
+:new: Added MC68701 datasheet listing  
+:new: Added AN906A/D  Self-Programming the MC68701 and the MC68701U4 Application Note listing  
+:new: Added EXORset 30 XDOS Editor User's Manual  
+:new: Added MEX6801EVM1 Evaluation Module User's Guide listing  
+:bug: Fixed "no-links" bug in utils.py  
 
 ## 2025-05-02
 
-- Automated  building of storage drawer layout
-- Added MCM68B10P in transit
-- Update MC68B00L in transit
-- Update MC68B00LS in transit
-- Update MC6850L in transit
-- Added MC68701L in transit
-- Added MC68B44L in transit
-- Added IC numbers to each IC page
+:new: Added MCM68B10P in transit  
+:new: Update MC68B00L in transit  
+:new: Update MC68B00LS in transit  
+:new: Update MC6850L in transit  
+:new: Added MC68701L in transit  
+:new: Added MC68B44L in transit  
+:new: Added IC numbers to each IC page  
+:atom_symbol: Automated building of storage drawer layout  
 
 ## 2025-04-30
 
-- Added MC6821P
-- Added MC68B45P
-- Added MC6821P
-- Added MC68B44P
-- Updated MCM6810EL
-- Added MC68SAM(D2)
-- Added MC6845P
-- Added MC6810P
+:new: Added MC6821P  
+:new: Added MC68B45P  
+:new: Added MC6821P  
+:new: Added MC68B44P  
+:new: Added MC68SAM(D2)  
+:new: Added MC6845P  
+:new: Added MC6810P  
+:eight_spoked_asterisk: Updated MCM6810EL  
 
 ## 2025-04-28
 
-- Expanded M6800 range to include different temperature processors
-- Restructured M6800. range
-- Corrected bugs in utils as a result of restructure
-- Added MEX6864 Hidden Refresh RAM Module listing + Manual
-- Added Addendum to M6800/M6809 MDOS FORTRAN Reference Manual M68FTN(D3) listing
-- Added 8K Dynamic RAM Module Supplement listing
-- Added link to Microprocessor Applications Manual
-- Added MM04 ROM/EPROM micromodule listing
-- Added MM01 listing
-- Acquired 10-Card cage
+:new: Added MEX6864 Hidden Refresh RAM Module listing + Manual  
+:new: Added Addendum to M6800/M6809 MDOS FORTRAN Reference Manual M68FTN(D3) listing  
+:new: Added 8K Dynamic RAM Module Supplement listing  
+:new: Added link to Microprocessor Applications Manual  
+:new: Added MM04 ROM/EPROM micromodule listing  
+:new: Added MM01 listing  
+:new: Acquired 10-Card cage    
+:atom_symbol: Expanded M6800 range to include different temperature processors    
+:atom_symbol: Restructured M6800. range    
+:bug: Corrected bugs in utils as a result of restructure  
 
 ## 2025-04-27
 
-- Added: 8K/16K, 1.0Mhz and 2.0MHz Static RAM Module User's Guide listing
-- Added EXORterm 150 EXORciser Display Console User's Guide listing
-- Added PROM Programmer III User's Guide listing
-- Added Basic Display Unit User's Guide listing
-- Added Floppy Disk Interface Adapter listing
-- Added M68MASR(D2) Macro Assemblers Reference Manual listing
-- Added MEX68PI2(D) Printer Interface listing
-- Added M68SFDC3(D3) Floppy Disk Controller listing
-- Added M6809 EXORciser User's Guide listing
-- Added ACIA/SSDA Module User's Guide listing
-- Added manuals and updates utils
-- Added the MDOS Linking Loader and MEX68DB2 Debug II manuals.
-- Updated the utility script to support the new manuals.
-- Added EXORdisk II Floppy Disk Controller Module User's Guide listing
-- Added EXORdisk User's Guide listing
+:new: Added: 8K/16K, 1.0Mhz and 2.0MHz Static RAM Module User's Guide listing  
+:new: Added EXORterm 150 EXORciser Display Console User's Guide listing  
+:new: Added PROM Programmer III User's Guide listing  
+:new: Added Basic Display Unit User's Guide listing  
+:new: Added Floppy Disk Interface Adapter listing  
+:new: Added M68MASR(D2) Macro Assemblers Reference Manual listing  
+:new: Added MEX68PI2(D) Printer Interface listing  
+:new: Added M68SFDC3(D3) Floppy Disk Controller listing  
+:new: Added M6809 EXORciser User's Guide listing  
+:new: Added ACIA/SSDA Module User's Guide listing  
+:new: Added manuals and updates utils  
+:new: Added the MDOS Linking Loader and MEX68DB2 Debug II manuals.  
+:new: Added EXORdisk II Floppy Disk Controller Module User's Guide listing  
+:new: Added EXORdisk User's Guide listing  
+:atom_symbol: Updated the utility script to support the new manuals.  
 
 ## 2025-04-26
 
-- Added M68MDOS listing
-- Added MCM6810EL listing
-- Added MC6821 DataSheet listing
-- Added MEK6802D5 Microcomputer Evaluation Board User’s Manual listing
-- Added MPL Language Reference Manual listing
-- Added Assembly Instructions M6800 Design Evaluation Kit listing
-- Added MC6862L
-- Added M6800/M6809 MDOS Fortran Reference Manual Listing
+:new: Added M68MDOS listing  
+:new: Added MCM6810EL listing  
+:new: Added MC6821 DataSheet listing  
+:new: Added MEK6802D5 Microcomputer Evaluation Board User’s Manual listing  
+:new: Added MPL Language Reference Manual listing  
+:new: Added Assembly Instructions M6800 Design Evaluation Kit listing  
+:new: Added MC6862L  
+:new: Added M6800/M6809 MDOS Fortran Reference Manual Listing  
 
 ## 2025-04-24
 
-- Added MC6800L
-- Added MC6862L
-- Added XC6820
-- Added MCM6830L7
-- Added HEPC4801L
-- Reformatted IC tables to improve look
+:new: Added MC6800L  
+:new: Added MC6862L  
+:new: Added XC6820  
+:new: Added MCM6830L7  
+:new: Added HEPC4801L  
+:atom_symbol: Reformatted IC tables to improve look  
 
 ## 2025-04-22
 
-- Added Listing for M68EXORbus specification
-- Added listing for M6800/M6809 Resident editor manual
-- Added some manuals for preparation
-- Added MC6850L IC  to collection
-- Added MC6862P IC - 2400 bps Digital Modulator - to collection
-- Corrected document location bug in create function of utils.py
+:new: Added Listing for M68EXORbus specification  
+:new: Added listing for M6800/M6809 Resident editor manual  
+:new: Added some manuals for preparation  
+:new: Added MC6850L IC  to collection  
+:new: Added MC6862P IC - 2400 bps Digital Modulator - to collection  
+:bug: Corrected document location bug in create function of utils.py  
 
 ## 2025-04-21
 
-- Added M68000 16-bit Microprocessor Programming Card for sale
-- Added MC146805E2 8-bit Microprocessor Programming Guide for sale
-- Added EXORset 30 PLOT 1 User’s Guide listing
-- Added Card Cage (10 Card) listing
-- Added M68ASM Cross Assembler source code (FORTRAN for PDP-11)
-- Added M6800 Support Software DEC PDP-11 Info Sheet
-- Added M6800 Support Software GE Info Sheet
-- Added Monoboard Microcomputer 1 Micromodule 1 listing
-- Added M6800 Cross Assembler Reference Manual listing (pending arrival)
-- Added Extended Display Supplement Basic Display Unit User's Guide listing
-- Commenced adding locations to documents
+:new: Added M68000 16-bit Microprocessor Programming Card for sale  
+:new: Added MC146805E2 8-bit Microprocessor Programming Guide for sale  
+:new: Added EXORset 30 PLOT 1 User’s Guide listing  
+:new: Added Card Cage (10 Card) listing  
+:new: Added M68ASM Cross Assembler source code (FORTRAN for PDP-11)  
+:new: Added M6800 Support Software DEC PDP-11 Info Sheet  
+:new: Added M6800 Support Software GE Info Sheet  
+:new: Added Monoboard Microcomputer 1 Micromodule 1 listing  
+:new: Added M6800 Cross Assembler Reference Manual listing (pending arrival)  
+:new: Added Extended Display Supplement Basic Display Unit User's Guide listing  
+:ophiuchus: Commenced adding locations to documents  
 
 ## 2025-04-20
 
-- Modified create function to refLect changes in document structure
-- Correctly indexed Manuals to include in the correct place in the TOC
-- More directory realignment
+:atom_symbol: Modified create function to refLect changes in document structure  
+:atom_symbol: Correctly indexed Manuals to include in the correct place in the TOC  
+:atom_symbol: More directory realignment  
 
 ## 2025-04-19
 
-- Added dependency for sphinx_collapse
-- Improvements to index
-- Fix for development systems table issue
-- Continued alignment of directory structures
+:atom_symbol: Added dependency for sphinx_collapse  
+:atom_symbol: Improvements to index  
+:atom_symbol: Continued alignment of directory structures  
+:bug: Fix for development systems table issue  
 
 ## 2025-04-09
 
-- Added MES6800
-- Added MEX6864(D)
-- Fixed some ongoing bugs in create.py
-- Added link to MEX6816-22D to point to the user's guide document
-- Updated collection.py to show the collection in order of type
-- Added new category: ICs
-- Added MC6860 IC
-- Added pdfs of MC6860L and Advance information datasheets
-- Added information to start to scope the collection
-- Added M68M01D Datasheet
-- Corrected bugs in create.py
-- Added M6800 CoRes Assembler Manual
-- Restructured Documents index to separate out different document types
-- Added new category of Application Notes
-- Added AN-771
-- Added new utility misc.py to perform miscellaneous offline helper functions
-- Added scan of MES6800 manual
-- Reordered contents
-- Added more manuals
-- Added interesting reference link to interesting.txt for future exploration
-- Added 8 new application note scans
-- Added listing of MEK6800D2 Evaluation Kit II Manual
-- Added new category - Engineering Ntes
-- Added new listing EN-100
-- Added M68BAS(D3) Listing
-- Added M68SXS Datasheet
-- Corrected listing for M68SXS Hardware
-- Corrected some bugs in collection.py
-- Added FORSALE category
-- Adds keyboard assembly manual to reference docs
-- Adds the M68KBD(D) keyboard assembly manual to the reference documents section, including the PDF, RST source, and associated image. This makes the manual accessible through the documentation.
-- Organized documentation and adds content
-- Refactored the document structure for better organization and added new datasheets and images to the collection.
-- Updates the collection date and fixes broken references.
-- Added general scope page to define the collection boundaries.
-- Added a first cut table of locations for ICs in storage
-- Added ExorCiser Datasheets booklet
-- Added Dahasheet for MC6847
-- Added C-Res Assembler Manual for sale
-- Grabbed MED6802D5 eval board manual
-- Grabbed MEK682RM manual
-- Added Microprocessor Course Binder
-- Added Systems Reference and Data Sheets
-- Added Peripheral Interface Adapter IC
-- Improved table presentation in collection page
-- Improved table presentation in datasheets page
-- Commenced consolidating helper scripts
-- Added EXORciser MDOS II/III Manual (1st and 2nd editions) listing
-- Added EXORciser User Guide 1st Edition listing
-- Added EXORciser User Guide 2nd Edition listing
-- Added M6800/M6801/M6809 Download Program User's Guide
-- Added MC6840P Programmable Timer
-- Folded all help scripts into utils.py
-- Updated create.py to include skeleton rubric link
-- Added MEX68B00(D): MEX6800-2 MPU II MODULE Users Guide
-- Added capability to create.py to capture comments and generate a pre-printed index line
-- Added many manuals to a holding area
-- Corrected create.py script
-- Added 1979 Memory products, Resident COBOL manual
-- Corrected M68PRM-D part number
-- Corrected M68MM05A  & MEX6816-22D (orphan)
-- Corrected EXORciser basic options (orphan)
+:new: Added MES6800  
+:new: Added MEX6864(D)  
+:new: Added link to MEX6816-22D to point to the user's guide document  
+:new: Added new category: ICs  
+:new: Added MC6860 IC  
+:new: Added pdfs of MC6860L and Advance information datasheets  
+:new: Added information to start to scope the collection  
+:new: Added M68M01D Datasheet  
+:new: Added M6800 CoRes Assembler Manual  
+:new: Added new category of Application Notes  
+:new: Added AN-771  
+:new: Added scan of MES6800 manual  
+:new: Added more manuals  
+:new: Added 8 new application note scans  
+:new: Added listing of MEK6800D2 Evaluation Kit II Manual  
+:new: Added new listing EN-100  
+:new: Added M68BAS(D3) Listing  
+:new: Added M68SXS Datasheet  
+:new: Added keyboard assembly manual to reference docs  
+:new: Added the M68KBD(D) keyboard assembly manual to the reference documents section, including the PDF, RST source, and associated image. This makes the manual accessible through the documentation.  
+:new: Added ExorCiser Datasheets booklet  
+:new: Added Dahasheet for MC6847  
+:new: Added Microprocessor Course Binder  
+:new: Added Systems Reference and Data Sheets  
+:new: Added Peripheral Interface Adapter IC  
+:new: Added EXORciser MDOS II/III Manual (1st and 2nd editions) listing  
+:new: Added EXORciser User Guide 1st Edition listing  
+:new: Added EXORciser User Guide 2nd Edition listing  
+:new: Added M6800/M6801/M6809 Download Program User's Guide  
+:new: Added MC6840P Programmable Timer  
+:new: Added MEX68B00(D): MEX6800-2 MPU II MODULE Users Guide  
+:new: Added 1979 Memory products, Resident COBOL manual  
+:new: Added C-Res Assembler Manual for sale  
+:new: Grabbed MED6802D5 eval board manual  
+:new: Grabbed MEK682RM manual  
+:atom_symbol: Added FORSALE category  
+:atom_symbol: Improved table presentation in collection page  
+:atom_symbol: Improved table presentation in datasheets page  
+:atom_symbol: Commenced consolidating helper scripts  
+:atom_symbol: Folded all help scripts into utils.py  
+:atom_symbol: Updated create.py to include skeleton rubric link  
+:atom_symbol: Added capability to create.py to capture comments and generate a pre-printed index line  
+:atom_symbol: Updated collection.py to show the collection in order of type  
+:atom_symbol: Reordered contents  
+:atom_symbol: Restructured Documents index to separate out different document types  
+:atom_symbol: Added many manuals to a holding area  
+:atom_symbol: Added new utility misc.py to perform miscellaneous offline helper functions  
+:atom_symbol: Added interesting reference link to interesting.txt for future exploration  
+:atom_symbol: Added new category - Engineering Notes  
+:atom_symbol: Added general scope page to define the collection boundaries.  
+:atom_symbol: Added a first cut table of locations for ICs in storage  
+:bug: Fixed some ongoing bugs in create.py  
+:bug: Corrected listing for M68SXS Hardware  
+:bug: Corrected some bugs in collection.py  
+:bug: Corrected create.py script  
+:bug: Corrected M68PRM-D part number  
+:bug: Corrected M68MM05A  & MEX6816-22D (orphan)  
+:bug: Corrected EXORciser basic options (orphan)  
+:bug: Corrected bugs in create.py  
 
 ## 2025-04-08
 
-- Added MC6840UM and corrected front page colour on Micro Dev Systems book
+:new: Added MC6840UM and corrected front page colour on Micro Dev Systems book  
 
 ## 2025-04-07
 
-- Added PDF for 1979's Motorola Development systems
-- Added 1979 Motorola Catalogue
-- Added initial script for creating blank pages
-- Added M68MM05A
+:new: Added PDF for 1979's Motorola Development systems  
+:new: Added 1979 Motorola Catalogue  
+:new: Added initial script for creating blank pages  
+:new: Added M68MM05A  
 
 ## 2025-04-06
 
-- Fixed issues with generating collection.rst
-- Refactored links from github to point to readthedocs
-- REMOVED ALL github-relqted documents
-- Added MC6809-6809E REF CARD
+:new: Added MC6809-6809E REF CARD  
+:atom_symbol: Refactored links from github to point to readthedocs  
+:put_litter_in_its_place: REMOVED ALL github-relqted documents  
+:bug: Fixed issues with generating collection.rst  
 
 ## 2025-04-04
 
-- Converted all to READTHEDOCS (Sphinx) format
-- Just some tidying up and final standardisation of templates etc
+:atom_symbol: Converted all to READTHEDOCS (Sphinx) format  
+:atom_symbol: Just some tidying up and final standardisation of templates etc  
 
 ## 2025-04-03
 
-- Converted Reference Cards to Sphinx & corrected issue with collection.py
+:atom_symbol: Converted Reference Cards to Sphinx & corrected issue with collection.py  
 
 ## 2025-04-02
 
-- Included requirements.txt
-- Initial working commit of read the docs
-- Corrected typo for readthe docs
-- Added full Sphinx configuration
-- Added readthedocs.yaml
-- Backed out readthedocs config
+:atom_symbol: Included requirements.txt  
+:atom_symbol: Initial working commit of read the docs  
+:bug: Corrected typo for readthe docs  
+:atom_symbol: Added full Sphinx configuration  
+:atom_symbol: Added readthedocs.yaml  
+:put_litter_in_its_place: Backed out readthedocs config  
 
 ## 2025-04-01
 
-- Updated for testing
-- Added conf.py for Sphinx documentation
-- Added requirements.txt for Sphinx build
-- Added Sphinx.rtd theme to conf.py's extensions list
-- Corrected theme typo
-- Added readthedocs core config
-- Added MC6845 Cathode Ray Tube Controller Programming
-- Added extra information and pictures to EDUCATOR-II
-- Added M68ADS Datasheet
-- Added preliminary M68ADS-1 French Datasheet
-- Updated collections.py to correctly identify software
-- Added MC6840 Programmable Timer Module Programming Summary
-- Added MPU Evalution Card MC6800 Microprocessor Board
-- Added M6800 Microprocessor Applications Manual
-- Added M6800 Microprocessor Instruction Set Summary
-- Changed title of part number in collection.md
+:new: Added MC6840 Programmable Timer Module Programming Summary  
+:new: Added MPU Evalution Card MC6800 Microprocessor Board  
+:new: Added M6800 Microprocessor Applications Manual  
+:new: Added M6800 Microprocessor Instruction Set Summary  
+:new: Added MC6845 Cathode Ray Tube Controller Programming  
+:new: Added extra information and pictures to EDUCATOR-II  
+:new: Added M68ADS Datasheet  
+:new: Added preliminary M68ADS-1 French Datasheet  
+:atom_symbol: Updated for testing  
+:atom_symbol: Added conf.py for Sphinx documentation  
+:atom_symbol: Added requirements.txt for Sphinx build  
+:atom_symbol: Added Sphinx.rtd theme to conf.py's extensions list  
+:atom_symbol: Corrected theme typo  
+:atom_symbol: Added readthedocs core config  
+:atom_symbol: Updated collections.py to correctly identify software  
+:atom_symbol: Changed title of part number in collection.md  
 
 ## 2025-03-31
 
-- Cleaned up images layout in HK1000
-- New Category (Other Hardware)
-- Added HEP Educator II
-- Added System Design and Data Sheet 1976 Printing
-- Finalised all current information sheets into common format
-- Added new link on README for Reference Manuals
-- Added  new Reference Document section
-- Added M6800 Programming Reference Manual
-- Added M68PRM(D) 1976 1st Edition
-- Added Catalog-compliant information for MC6850 and M68MM07
-- Adjusted presentation of check marks on individual product pages
-- Added GPIA-Reference Card
+:new: Added HEP Educator II  
+:new: Added System Design and Data Sheet 1976 Printing  
+:new: Added M6800 Programming Reference Manual  
+:new: Added M68PRM(D) 1976 1st Edition  
+:new: Added Catalog-compliant information for MC6850 and M68MM07  
+:new: Added GPIA-Reference Card  
+:atom_symbol: New Category (Other Hardware)  
+:atom_symbol: Finalised all current information sheets into common format  
+:atom_symbol: Added new link on README for Reference Manuals  
+:atom_symbol: Added  new Reference Document section  
+:atom_symbol: Adjusted presentation of check marks on individual product pages  
+:atom_symbol: Cleaned up images layout in HK1000  
 
 ## 2025-03-30
 
-- Added TYPE column to collection table
-- First cut of collections.py
+:atom_symbol: Added TYPE column to collection table  
+:atom_symbol: First cut of collections.py  
 
 ## 2025-03-29
 
-- Corrected acquisition date
-- Added .gitignore
-- Corrected bad link in MEX6816-22D
-- Reworked some text and better formatted basic options
-- Added README logo and conventions
+:bug: Corrected acquisition date  
+:atom_symbol: Added .gitignore  
+:atom_symbol: Reworked some text and better formatted basic options  
+:atom_symbol: Added README logo and conventions  
+:bug: Corrected bad link in MEX6816-22D  
 
 ## 2025-03-28
 
-
-- Corrected some typos
-- Added additional structures
-- Added additional structures and further documents
+:atom_symbol: Added additional structures  
+:atom_symbol: Added additional structures and further documents  
+:bug: Corrected some typos  
 
 ## 2025-03-27
 
-- Added link to basic options
-- Moved files and partially added Development Systems
+:atom_symbol: Added link to basic options  
+:atom_symbol: Moved files and partially added Development Systems  
 
 ## 2025-03-26
 
-- Typo in checkmark emoji
-- Added ownership of MEX6816-22D
-- Added first page of EXORCiser tools/modules
-- Initial commit
+:new: Added ownership of MEX6816-22D  
+:bug: Typo in checkmark emoji  
+:atom_symbol: Added first page of EXORCiser tools/modules  
+:atom_symbol: Initial commit  

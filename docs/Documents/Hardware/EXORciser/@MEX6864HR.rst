@@ -2,7 +2,7 @@
 
 .. _MEX6864HR:
 
-.. #Metadata {'Product':'MEX6864 64K Hidden Refresh RAM','Folder': ' ','Comments':''}
+.. #Metadata {'Product':'MEX6864 64K Hidden Refresh RAM Module','Folder':' ', 'DisplayName':'MEX6864','Level0':'Development Systems','Level1':'Memory Expansions'}
 
 MEX6864 64K Hidden Refresh RAM
 ==============================

@@ -2,7 +2,7 @@
 
 .. _DS-M68ADS1-FRENCH:
 
-.. #Metadata {'Product':'Autonomous Development System (French) Datasheet','Folder': '2'}
+.. #Metadata {'Product':'Autonomous Development System (French) Datasheet','Folder': '2','Level0':'DataSheets','Level1':'Development Systems','DisplayName':'M68ADS1(French)','DocumentStatus':'advanceinfo','ProductionDate':'1976'}
 
 Autonomous Development System (French) Datasheet
 ================================================

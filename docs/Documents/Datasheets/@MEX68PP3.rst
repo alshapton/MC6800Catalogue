@@ -2,7 +2,7 @@
 
 .. _DS-MEX68PP3:
 
-.. #Metadata {'Product':'MEX68PP3 EROM/PROM Programmer Module','Folder': '2'}
+.. #Metadata {'Product':'MEX68PP3 EROM/PROM Programmer Module','Folder': '2','Level0':'DataSheets','Level1':'Modules','DocumentStatus':'preliminaryinfo','ProductionDate':'April 30 1978'}
 
 MEX68PP3 EROM/PROM Programmer Module Datasheet
 ==============================================

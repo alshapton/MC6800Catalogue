@@ -2,6 +2,8 @@
 
 .. _MEX68PP3:
 
+.. #Metadata {'Product':'MEX68PP3 PROM Programmer III','Folder':' ', 'DisplayName':'MEX68PP3','Level0':'Development Systems','Level1':'EXORciser Options'}
+
 MEX68PP3 PROM Programmer III
 ============================
 

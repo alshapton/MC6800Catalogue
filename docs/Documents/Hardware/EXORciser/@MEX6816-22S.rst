@@ -2,6 +2,8 @@
 
 .. _MEX6816-22S:
 
+.. #Metadata {'Product':'MEX6816-22S 16K 2.0 Mhz Static RAM Module','Folder':' ', 'DisplayName':'MEX6816-22S','Level0':'Development Systems','Level1':'Memory Expansions'}
+
 MEX6816-22S 16K 2.0 Mhz Static RAM Module
 =========================================
 

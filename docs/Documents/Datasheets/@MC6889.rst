@@ -2,7 +2,7 @@
 
 .. _MC6889:
 
-.. #Metadata {'Product':'NonInverting Quad Three-State Bus Transceiever','Folder': 'None'}
+.. #Metadata {'Product':'NonInverting Quad Three-State Bus Transceiever','Folder': 'None', 'DisplayName':'MC6889','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'confirminfo','ProductionDate':'1983'}
 
 NonInverting Quad Three-State Bus Transceiever
 ==============================================

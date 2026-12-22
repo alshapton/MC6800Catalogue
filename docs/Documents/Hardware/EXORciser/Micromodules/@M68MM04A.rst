@@ -2,7 +2,7 @@
 
 .. _M68MM04A:
 
-.. #Metadata {'Product':'M68MM04A Micromodule 4A ROM/EPROM Module','Folder': 'Hardware'}
+.. #Metadata {'Product':'M68MM04A Micromodule 4A ROM/EPROM Module','Folder': 'Hardware', 'DisplayName':'M68MM01A2','Level0':'Development Systems','Level1':'Micromodules'}
 
 M68MM04A Micromodule 4A ROM/EPROM Module
 ========================================

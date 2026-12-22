@@ -2,6 +2,8 @@
 
 .. _M68MMSK:
 
+.. #Metadata {'Product':'M68MMSK','Name':'Short Chassis Rack Mounting Kit','Folder':' ', 'DisplayName':'M68MMSK','Level0':'Development Systems','Level1':'Hardware'}
+
 Short Chassis Rack Mounting Kit
 ===============================
 

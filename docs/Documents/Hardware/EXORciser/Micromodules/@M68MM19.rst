@@ -2,9 +2,9 @@
 
 .. _M68MM19:
 
-.. #Metadata {'Product':'M68MM19 Micromodule 17 6809 Monoboard Microcomputer','Folder': ' '}
+.. #Metadata {'Product':'M68MM19 Micromodule 19 6809 Monoboard Microcomputer','Folder':' ', 'DisplayName':'M68MM19','Level0':'Development Systems','Level1':'Micromodules'}
 
-M68MM19 Micromodule 17 6809 Monoboard Microcomputer
+M68MM19 Micromodule 19 6809 Monoboard Microcomputer
 ===================================================
 
 .. include:: M68MM19.carousel.rst

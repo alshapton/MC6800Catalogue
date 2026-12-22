@@ -2,7 +2,7 @@
 
 .. _MC6828:
 
-.. #Metadata {'Product':'Priority Interrupt Controller','Folder': 'None'}
+.. #Metadata {'Product':'Priority Interrupt Controller','Folder':'None', 'DisplayName':'MC6828','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'confirminfo'}
 
 Priority Interrupt Controller
 =============================

@@ -2,6 +2,8 @@
 
 .. _M68ICC1:
 
+.. #Metadata {'Product':'M68ICC1','Name':'Interconnection Cables Set','Folder':' ', 'DisplayName':'M68ICC1','Level0':'Development Systems','Level1':'Hardware'}
+
 Interconnection Cables Set
 ==========================
 

@@ -2,8 +2,10 @@
 
 .. _MEX68488:
 
-MEX 68488 GPIA Support Module
-=============================
+.. #Metadata {'Product':'MEX68488 GPIA Support Module','Folder':' ', 'DisplayName':'MEX68488','Level0':'Development Systems','Level1':'EXORciser Options'}
+
+MEX68488 GPIA Support Module
+============================
 
 .. image:: ../../../images/NOIMAGE.png
    :width: 400
