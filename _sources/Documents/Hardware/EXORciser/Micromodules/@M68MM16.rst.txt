@@ -2,7 +2,7 @@
 
 .. _M68MM16:
 
-.. #Metadata {'Product':'M68MM16 Micromodule 16 Memory-I/O-Timer Expansion Module','Folder': 'Hardware'}
+.. #Metadata {'Product':'M68MM16 Micromodule 16 Memory-I/O-Timer Expansion Module','Folder':'Hardware', 'DisplayName':'M68MM16','Level0':'Development Systems','Level1':'Micromodules'}
 
 M68MM16 Micromodule 16 Memory-I/O-Timer Expansion Module
 ========================================================

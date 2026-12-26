@@ -3,6 +3,7 @@
 .. _DS-M68EML:
 
 .. #Metadata {'Product':'M6800 Simulator Datasheet','Folder': 'M6800 Microcomputer System Support Products'}
+.. #Metadata {'Product':'M6800 Simulator Datasheet','Folder': 'M6800 Microcomputer System Support Products','Level0':'DataSheets','Level1':'Development Systems','DisplayName':'M68EML','DocumentStatus':'advanceinfo','ProductionDate':'1976'}
 
 M6800 Simulator Datasheet
 =========================

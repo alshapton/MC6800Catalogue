@@ -2,7 +2,7 @@
 
 .. _MC68701U4:
 
-.. #Metadata {'Product':'MC68701 Microcomputer Unit with 8-bit-EPROM','Folder': 'None'}
+.. #Metadata {'Product':'MC68701 Microcomputer Unit with 8-bit-EPROM','Folder':'None', 'DisplayName':'MC68701U4','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'advanceinfo'}
 
 MC68701 Microcomputer Unit with 8-bit-EPROM
 ===========================================

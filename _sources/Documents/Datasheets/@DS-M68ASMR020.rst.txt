@@ -2,7 +2,7 @@
 
 .. _DS-M68ASMR020:
 
-.. #Metadata {'Product':'M6800 Resident Macro Asembler and Linkage Editor Datasheet','Folder': 'M6800 Microcomputer System Support Products'}
+.. #Metadata {'Product':'M6800 Resident Macro Asembler and Linkage Editor Datasheet','Folder': 'M6800 Microcomputer System Support Products','Level0':'DataSheets','Level1':'Development Systems','DisplayName':'M68ASMR020','DocumentStatus':'advanceinfo','ProductionDate':'1975'}
 
 M6800 Resident Macro Asembler and Linkage Editor Datasheet
 ==========================================================

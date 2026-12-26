@@ -2,6 +2,8 @@
 
 .. _EXORSET-30:
 
+.. #Metadata {'Product':'Motorola Exorset 30 Model M6809 Set 30','Folder':'', 'DisplayName':'EXORSET-30','Level0':'Development Systems','Level1':'Development Systems'}
+
 Motorola Exorset 30 Model M6809 Set 30
 ======================================
 

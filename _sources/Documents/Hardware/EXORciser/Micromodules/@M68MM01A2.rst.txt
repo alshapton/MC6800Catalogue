@@ -2,7 +2,7 @@
 
 .. _M68MM01A2:
 
-.. #Metadata {'Product':'Monoboard Micromodule 1A/1A2','Folder': ' '}
+.. #Metadata {'Product':'Monoboard Micromodule 1A/1A2','Folder':' ', 'DisplayName':'M68MM01A2','Level0':'Development Systems','Level1':'Micromodules'}
 
 Monoboard Micromodule 1A/1A2
 ============================

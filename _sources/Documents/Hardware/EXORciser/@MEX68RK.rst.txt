@@ -2,7 +2,7 @@
 
 .. _MEX68RK:
 
-.. #Metadata {'Product':'EXORciser 1 Rack Mounted Conversion Kit','Folder': 'None'}
+.. #Metadata {'Product':'MEX68RK','Name':'Rack Mounted Conversion Kit','Folder':' ', 'DisplayName':'MEX68RK','Level0':'Development Systems','Level1':'Hardware'}
 
 Rack Mounted Conversion Kit
 ===========================

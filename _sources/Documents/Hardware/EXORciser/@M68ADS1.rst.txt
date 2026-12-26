@@ -2,6 +2,8 @@
 
 .. _M68ADS1:
 
+.. #Metadata {'Product':'M68ADS1','Name':'Autonomous Development System','Folder':' ', 'DisplayName':'M68ADS1','Level0':'Development Systems','Level1':'Hardware'}
+
 Autonomous Development System
 =============================
 

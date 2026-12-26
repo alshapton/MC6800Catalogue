@@ -2,7 +2,7 @@
 
 .. _DS-M6800ResSoftware:
 
-.. #Metadata {'Product':'M6800 Co-Resident Software Datasheet','Folder': 'M6800 Microcomputer System Support Products'}
+.. #Metadata {'Product':'M6800 Co-Resident Software Datasheet','Folder': 'M6800 Microcomputer System Support Products','Level0':'DataSheets','Level1':'Development Systems','DisplayName':'N/A','DocumentStatus':'advanceinfo','ProductionDate':'1975'}
 
 M6800 Co-Resident Software Datasheet
 ====================================

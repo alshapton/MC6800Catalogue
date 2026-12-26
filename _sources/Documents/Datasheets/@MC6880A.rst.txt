@@ -2,7 +2,7 @@
 
 .. _MC6880A:
 
-.. #Metadata {'Product':'Quad Three-State Bus Transceiver','Folder': 'None'}
+.. #Metadata {'Product':'Quad Three-State Bus Transceiver','Folder': 'None', 'DisplayName':'MC6880A','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'confirminfo','ProductionDate':'1983'}
 
 Quad Three-State Bus Transceiver
 ================================

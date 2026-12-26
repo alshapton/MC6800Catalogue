@@ -2,7 +2,7 @@
 
 .. _M68MM15A1:
 
-.. #Metadata {'Product':'M68MM15A1 Micromodule 15A1 High Level 32-Channel A/D module','Folder': 'None'}
+.. #Metadata {'Product':'M68MM15A1 Micromodule 15A1 High Level 32-Channel A/D module','Folder':'None', 'DisplayName':'M68MM15A1','Level0':'Development Systems','Level1':'Micromodules'}
 
 M68MM15A1 Micromodule 15A1 High Level 32-Channel A/D module
 ===========================================================

@@ -2,7 +2,7 @@
 
 .. _MEX68CT:
 
-.. #Metadata {'Product':'MEX68CT MOTEST (Component Tester)','Folder': ' ','Comments':''}
+.. #Metadata {'Product':'MEX68CT','Name':'MEX68CT MOTEST (Component Tester)','Folder':' ', 'DisplayName':'MEX68CT','Level0':'Development Systems','Level1':'Hardware'}
 
 MOTEST (Component Tester)
 =========================

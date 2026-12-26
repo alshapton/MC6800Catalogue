@@ -2,7 +2,7 @@
 
 .. _EXORciser DS booklet:
 
-.. #Metadata {'Product':'EXORciser Data Sheets','Folder': 'None'}
+.. #Metadata {'Product':'EXORciser Data Sheets','Folder': 'None','Level0':'DataSheets','Level1':'Development Systems','DisplayName':'N/A','ProductionDate':'August 1975'}
 
 EXORciser Data Sheets
 =====================

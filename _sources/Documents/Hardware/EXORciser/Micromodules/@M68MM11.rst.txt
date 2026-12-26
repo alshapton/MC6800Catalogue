@@ -2,6 +2,8 @@
 
 .. _M68MM11:
 
+.. #Metadata {'Product':'Micromodule 11 RS·232·to·TTY adapter module','Folder':' ', 'DisplayName':'M68MM11','Level0':'Development Systems','Level1':'Micromodules'}
+
 Micromodule 11 RS·232·to·TTY adapter module
 ===========================================
 

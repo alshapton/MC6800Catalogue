@@ -2,7 +2,7 @@
 
 .. _M68MM01B1:
 
-.. #Metadata {'Product':'Micromodule 01B1 Datasheet','Folder': '2'}
+.. #Metadata {'Product':'Micromodule 01B1 Datasheet','Folder': '2','Level0':'DataSheets','Level1':'Modules','DisplayName':'M68MM01B1','ProductionDate':'April 20 1978','DocumentStatus':'preliminaryinfo'}
 
 Micromodule 01B1 Datasheet
 ==========================

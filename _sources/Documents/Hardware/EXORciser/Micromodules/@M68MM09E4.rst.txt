@@ -2,6 +2,8 @@
 
 .. _M68MM09E4:
 
+.. #Metadata {'Product':'M68MM09E4 Micromodule 09 - 4K x 8-bit CMOS-RAM Module','Folder':' ', 'DisplayName':'M68MM09E4','Level0':'Development Systems','Level1':'Micromodules'}
+
 M68MM09E4 Micromodule 09 - 4K x 8-bit CMOS-RAM Module
 =====================================================
 

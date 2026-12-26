@@ -2,7 +2,7 @@
 
 .. _MC6809E:
 
-.. #Metadata {'Product':'8-Bit Processing Unit','Folder': 'None'}
+.. #Metadata {'Product':'8-Bit Processing Unit','Folder':'None', 'DisplayName':'MC6809E','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'confirminfo'}
 
 8-Bit Processing Unit
 =====================

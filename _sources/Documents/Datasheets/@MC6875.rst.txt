@@ -2,7 +2,7 @@
 
 .. _MC6875:
 
-.. #Metadata {'Product':'M6800 Clock Generator (MC6875)','Folder': 'None'}
+.. #Metadata {'Product':'M6800 Clock Generator','Folder': 'None', 'DisplayName':'MC6875','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'confirminfo'}
 
 M6800 Clock Generator (MC6875)
 ==============================

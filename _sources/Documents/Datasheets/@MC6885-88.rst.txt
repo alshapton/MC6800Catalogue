@@ -2,7 +2,7 @@
 
 .. _MC6885-88:
 
-.. #Metadata {'Product':'MC6885/6/7/8 Hex Three-State Buffer Inverters','Folder': 'None'}
+.. #Metadata {'Product':'MC6885/6/7/8 Hex Three-State Buffer Inverters','Folder': 'None', 'DisplayName':'MC6885/6/7/8','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'confirminfo','ProductionDate':'1983'}
 
 MC6885/6/7/8 Hex Three-State Buffer Inverters
 =============================================

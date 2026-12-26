@@ -2,7 +2,7 @@
 
 .. _M68KBD1:
 
-.. #Metadata {'Product':'M68KBD1','Name':'M68KBD1 Full ASCII Keyboard','Folder': 'Hardware'}
+.. #Metadata {'Product':'M68KBD1','Name':'M68KBD1 Full ASCII Keyboard','Folder':'Hardware', 'DisplayName':'M68KBD1','Level0':'Development Systems','Level1':'Hardware','Comments':'M68KBD1 mounted in M68KBC1'}
 
 Full ASCII Keyboard
 ===================

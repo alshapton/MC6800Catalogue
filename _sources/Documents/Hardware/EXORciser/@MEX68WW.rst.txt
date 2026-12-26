@@ -2,7 +2,7 @@
 
 .. _MEX68WW:
 
-.. #Metadata {'Product':'MEX68WW Universal Wirewrap Module','Folder': ' ','Comments':''}
+.. #Metadata {'Product':'MEX68WW Universal Wirewrap Module','Folder':'Hardware','DisplayName':'MEX68WW','Level0':'Development Systems','Level1':'EXORciser Options'}
 
 MEX68WW Universal Wirewrap Module
 =================================
@@ -17,5 +17,5 @@ MEX68WW Universal Wirewrap Module
    :header: "Acquired"
    :widths: auto
 
-   |Present| 28-NOV-2026
+   |present| 28-NOV-2026
 

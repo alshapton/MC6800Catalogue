@@ -2,6 +2,8 @@
 
 .. _MC68B52:
 
+.. #Metadata {'Product':'MC68B52','Name':'MC68B52 SSDA Conversion Device','Folder':' ', 'DisplayName':'MC68B52','Level0':'Development Systems','Level1':'Hardware'}
+
 MC68B52 SSDA Conversion Device
 ==============================
 

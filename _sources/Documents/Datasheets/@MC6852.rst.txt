@@ -2,7 +2,7 @@
 
 .. _MC6852:
 
-.. #Metadata {'Product':'Synchronous Serial Data Adapter (SSDA)','Folder': 'None'}
+.. #Metadata {'Product':'Synchronous Serial Data Adapter (SSDA)','Folder': 'None', 'DisplayName':'MC6852','Level0':'DataSheets','Level1':'Integrated Circuits'}
 
 Synchronous Serial Data Adapter (SSDA)
 ======================================

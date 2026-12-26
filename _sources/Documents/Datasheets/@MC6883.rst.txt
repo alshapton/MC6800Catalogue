@@ -2,7 +2,7 @@
 
 .. _MC6883:
 
-.. #Metadata {'Product':'MC6883 Synchronous Address Multiplexer','Folder': 'None'}
+.. #Metadata {'Product':'MC6883 Synchronous Address Multiplexer','Folder': 'None', 'DisplayName':'MC6883','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'advanceinfo','ProductionDate':'1983'}
 
 MC6883 Synchronous Address Multiplexer
 ======================================

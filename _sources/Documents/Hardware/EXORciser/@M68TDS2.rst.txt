@@ -2,7 +2,7 @@
 
 .. _M68TDS2:
 
-.. #Metadata {'Product':'TDS2','Folder': 'None'}
+.. #Metadata {'Product':'TDS2','Folder':'', 'DisplayName':'TDS2','Level0':'Development Systems','Level1':'Development Systems'}
 
 M68TDS2
 =======

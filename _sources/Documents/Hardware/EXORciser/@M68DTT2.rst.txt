@@ -2,7 +2,7 @@
 
 .. _M68DTT2:
 
-.. #Metadata {'Product':'220 Volt Table Top EXORciser 1','Folder': 'None'}
+.. #Metadata {'Product':'220 Volt Table Top EXORciser 1','Folder':'', 'DisplayName':'M68DTT2','Level0':'Development Systems','Level1':'Development Systems'}
 
 220 Volt Table Top EXORciser 1
 ==============================

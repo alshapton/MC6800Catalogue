@@ -2,7 +2,7 @@
 
 .. _MEX6816-22D:
 
-.. #Metadata {'Product':'MEX6816-22D 16K Dynamic RAM','Folder': 'Hardware','Comments':''}
+.. #Metadata {'Product':'MEX6816-22D 16K Dynamic RAM','Folder':'Hardware', 'DisplayName':'MEX6816-22D','Level0':'Development Systems','Level1':'Memory Expansions'}
 
 MEX6816-22D 16K Dynamic RAM
 ===========================

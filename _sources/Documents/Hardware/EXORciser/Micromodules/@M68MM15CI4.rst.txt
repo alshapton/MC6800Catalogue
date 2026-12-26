@@ -2,8 +2,10 @@
 
 .. _M68MM15CI4:
 
-Current High-Level Voltage D/ A Module Four-channel 12-bit digital-to-analog converter
-======================================================================================
+.. #Metadata {'Product':'Current High·Level Voltage D/A Module Four 12-bit digital-to-analog converter','Folder':' ', 'DisplayName':'M68MM15CI4','Level0':'Development Systems','Level1':'Micromodules'}
+
+Current High-Level Voltage D/A Module Four-channel 12-bit digital-to-analog converter
+=====================================================================================
 
 .. image:: ../../../../images/NOIMAGE.png
    :width: 400

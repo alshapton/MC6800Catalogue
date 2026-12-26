@@ -2,6 +2,8 @@
 
 .. _MGD6800DSM:
 
+.. #Metadata {'Product':'MGD6800DSM Data Security Module','Folder':' ', 'DisplayName':'MGD6800DSM','Level0':'Development Systems','Level1':'EXORciser Options'}
+
 MGD6800DSM Data Security Module
 ===============================
 

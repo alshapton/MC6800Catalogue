@@ -2,6 +2,8 @@
 
 .. _MEX68SPM:
 
+.. #Metadata {'Product':'MEX68SPM System Performance Module','Folder':' ', 'DisplayName':'MEX68SPM','Level0':'Development Systems','Level1':'EXORciser Options'}
+
 MEX68SPM System Performance Module
 ==================================
 

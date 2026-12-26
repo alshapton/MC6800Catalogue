@@ -2,6 +2,8 @@
 
 .. _M68CIM1:
 
+.. #Metadata {'Product':'M68CIM1','Name':'Audio Cassette Interface Module','Folder':' ', 'DisplayName':'M68CIM1','Level0':'Development Systems','Level1':'Hardware'}
+
 Audio Cassette Interface Module
 ===============================
 

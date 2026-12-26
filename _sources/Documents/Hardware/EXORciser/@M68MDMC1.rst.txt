@@ -2,6 +2,8 @@
 
 .. _M68MDMC1:
 
+.. #Metadata {'Product':'M68MDMC1','Name':'Display Monitor Cabinet for 5 inch CRT Monitor','Folder':' ', 'DisplayName':'M68MDMC1','Level0':'Development Systems','Level1':'Hardware'}
+
 Display Monitor Cabinet for 5 inch CRT Monitor
 ==============================================
 

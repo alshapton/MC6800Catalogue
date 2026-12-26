@@ -2,6 +2,8 @@
 
 .. _MEX6848-1HR:
 
+.. #Metadata {'Product':'MEX6848-1HR 48K Hidden Refresh RAM Module','Folder':' ', 'DisplayName':'MEX6848-1HR','Level0':'Development Systems','Level1':'Memory Expansions'}
+
 MEX6848-1HR 48K Hidden Refresh RAM Module
 =========================================
 

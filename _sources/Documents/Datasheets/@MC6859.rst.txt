@@ -3,6 +3,7 @@
 .. _DS-MC6859:
 
 .. #Metadata {'Product':'MC6859 Data Security Device','Folder': ' ','Comments':''}
+.. #Metadata {'Product':'MC6859 Data Security Device','Folder': 'None', 'DisplayName':'MC6859','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'advanceinfo','ProductionDate':'1981'}
 
 DS-MC6859 Data Security Device
 ==============================

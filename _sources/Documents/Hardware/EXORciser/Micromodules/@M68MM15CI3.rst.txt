@@ -2,6 +2,8 @@
 
 .. _M68MM15CI3:
 
+.. #Metadata {'Product':'Current High·Level Voltage D/A Module Three 12-bit digital-to-analog converter','Folder':' ', 'DisplayName':'M68MM15CI3','Level0':'Development Systems','Level1':'Micromodules'}
+
 Current High-Level Voltage D/ A Module Three-channel 12-bit digital-to-analog converter
 =======================================================================================
 

@@ -2,7 +2,7 @@
 
 .. _MC6854:
 
-.. #Metadata {'Product':'Advanced Data Link Controller (ADLC)','Folder': 'None'}
+.. #Metadata {'Product':'Advanced Data Link Controller (ADLC)','Folder': 'None', 'DisplayName':'MC6854','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'confirminfo','ProductionDate':'1985'}
 
 Advanced Data Link Controller (ADLC)
 ====================================

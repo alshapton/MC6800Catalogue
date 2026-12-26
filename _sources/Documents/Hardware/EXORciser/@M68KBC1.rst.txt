@@ -2,7 +2,7 @@
 
 .. _M68KBC1:
 
-.. #Metadata {'Product':'M68KBC1','Name':'M68KBC1 Keyboard Enclosure','Folder': 'Hardware'}
+.. #Metadata {'Product':'M68KBC1','Name':'M68KBC1 Keyboard Enclosure','Folder':'Hardware', 'DisplayName':'M68KBC1','Level0':'Development Systems','Level1':'Hardware','Comments':'M68KBC1 with mounted M68KBD1 Keyboard'}
 
 Keyboard Enclosure
 ==================

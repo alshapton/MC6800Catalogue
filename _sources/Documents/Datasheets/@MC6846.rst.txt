@@ -3,6 +3,7 @@
 .. _MC6846:
 
 .. #Metadata {'Product':'ROM I/O Timer','Folder': 'None'}
+.. #Metadata {'Product':'ROM I/O Timer','Folder': 'None', 'DisplayName':'MC6846','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'confirminfo'}
 
 ROM I/O Timer
 =============

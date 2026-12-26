@@ -2,7 +2,7 @@
 
 .. _MC6839:
 
-.. #Metadata {'Product':'Floating-Point ROM','Folder': 'None'}
+.. #Metadata {'Product':'Floating-Point ROM','Folder':'None', 'DisplayName':'MC6839','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'advanceinfo'}
 
 Floating-Point ROM
 ==================

@@ -2,7 +2,7 @@
 
 .. _MC6844:
 
-.. #Metadata {'Product':'MC6844 Direct Memory Access Controller (DMAC)','Folder': 'None'}
+.. #Metadata {'Product':'MC6844 Direct Memory Access Controller (DMAC)','Folder': 'None', 'DisplayName':'MC6844','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'confirminfo'}
 
 MC6844 Direct Memory Access Controller (DMAC)
 =============================================
