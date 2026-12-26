@@ -3,7 +3,7 @@
 Timeline
 ========
 
-This is the timeline of acquisitions (as at 20-12-2026).
+This is the timeline of acquisitions (as at 22-12-2026).
 
 .. csv-table::
    :header: "Date","Product" 

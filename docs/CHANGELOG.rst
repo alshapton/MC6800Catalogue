@@ -17,6 +17,22 @@ Changes to the repository are documented here.
 DEC-2026
 --------
 
+:material-twotone:`control_point_duplicate;2em;sd-text-success` Added M68MASR(D) Macro Assemblers Reference Manual listing
+  
+  
+  
+  
+  
+  
+  
+:material-twotone:`control_point_duplicate;2em;sd-text-success` Added 2 earlier versions of EXORdisk II/II Disk Drive Unit Maintenance Manual to listing
+  
+  
+  
+  
+  
+  
+  
 :material-twotone:`control_point_duplicate;2em;sd-text-success` Added EXORdisk II Floppy Disk Controller Module Users Guide to listing
   
   

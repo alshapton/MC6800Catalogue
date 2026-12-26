@@ -17,6 +17,8 @@ Changes to the repository are documented here.
 
 ## DEC-2026
 
+:new: Added M68MASR(D) Macro Assemblers Reference Manual listing  
+:new: Added 2 earlier versions of EXORdisk II/II Disk Drive Unit Maintenance Manual to listing  
 :new: Added EXORdisk II Floppy Disk Controller Module Users Guide to listing
 :new: Added M68SFDRK3(D1) Rack Mounting Kit Installation Instructions to listing  
 :new: Added M68SDT2(S1) Using M6800 EXORciser II Systems to listing  
