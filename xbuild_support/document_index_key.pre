@@ -1,0 +1,11 @@
+.. rubric:: Key to symbols
+
+.. csv-table:: 
+   :header: "","Description"
+   :widths: auto
+   
+   "|preliminaryinfo|","Preliminary Information (will be subject to change)"
+   "|advanceinfo|","Advance Information (may be subject to change)"
+   "|confirminfo|","Datasheet represents manufactured specification"
+   "|cancelled|","Product never shipped or cancelled."
+   "|document|","Part of a larger single document."

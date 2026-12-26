@@ -2,7 +2,7 @@
 
 .. _DS-M6809-PASCLI:
 
-.. #Metadata {'Product':'M6809 Pascal Compiler Datasheet','Folder': 'None'}
+.. #Metadata {'Product':'M6809 Pascal Compiler Datasheet','Folder': 'None','Level0':'DataSheets','Level1':'Development Systems','DisplayName':'N/A','DocumentStatus':'advanceinfo','ProductionDate':'1979'}
 
 M6809 Pascal Compiler Datasheet
 ===============================

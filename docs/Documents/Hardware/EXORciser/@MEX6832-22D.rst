@@ -2,7 +2,7 @@
 
 .. _MEX6832-22D:
 
-.. #Metadata {'Product':'32K Dynamic RAM Module with parity','Folder': '','Comments':''}
+.. #Metadata {'Product':'32K Dynamic RAM Module with parity','Folder':' ', 'DisplayName':'MEX6832-22D','Level0':'Development Systems','Level1':'Memory Expansions'}
 
 32K Dynamic RAM Module with parity
 ==================================

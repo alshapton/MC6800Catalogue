@@ -2,6 +2,8 @@
 
 .. _M68MM13A:
 
+.. #Metadata {'Product':'Micromodule 13A - 32 digital outputs (contact closures) micromodule','Folder':' ', 'DisplayName':'M68MM13A','Level0':'Development Systems','Level1':'Micromodules'}
+
 Micromodule 13A - 16 digital outputs (contact closures) micromodule
 ===================================================================
 

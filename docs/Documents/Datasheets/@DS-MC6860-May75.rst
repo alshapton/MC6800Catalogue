@@ -2,7 +2,7 @@
 
 .. _DS-MC6860-MAY75:
 
-.. #Metadata {'Product':'MC6860 Slow Speed Modem','Folder': '<SYSREF>','Comments':''}
+.. #Metadata {'Product':'MC6860 Slow Speed Modem','Folder': '<SYSREF>','DisplayName':'MC6860','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'advanceinfo','ProductionDate':'May 1975','Comments':':ref:`M6800 Systems Reference and Data Sheets <SYSREF>`'}
 
 MC6860 Slow Speed Modem
 =======================

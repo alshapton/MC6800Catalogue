@@ -2,7 +2,7 @@
 
 .. _M68MM15B:
 
-.. #Metadata {'Product':'M68MM15B Micromodule 15B Low Level A/D module','Folder': 'Hardware'}
+.. #Metadata {'Product':'M68MM15B Micromodule 15B Low Level A/D module','Folder':'Hardware', 'DisplayName':'M68MM15B','Level0':'Development Systems','Level1':'Micromodules'}
 
 M68MM15B Micromodule 15B Low Level A/D module
 =============================================

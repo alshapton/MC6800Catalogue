@@ -2,7 +2,7 @@
 
 .. _M68MM15A:
 
-.. #Metadata {'Product':'M68MM15A Micromodule 15A High Level 16-Channel A/D module','Folder': 'Hardware'}
+.. #Metadata {'Product':'M68MM15A Micromodule 15A High Level 16-Channel A/D module','Folder':'Hardware', 'DisplayName':'M68MM15A','Level0':'Development Systems','Level1':'Micromodules'}
 
 M68MM15A Micromodule 15A High Level 16-Channel A/D module
 =========================================================

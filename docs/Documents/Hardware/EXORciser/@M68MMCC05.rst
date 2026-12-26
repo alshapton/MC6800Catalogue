@@ -2,6 +2,8 @@
 
 .. _M68MMCC05:
 
+.. #Metadata {'Product':'M68MMCC05','Name':'Micromodule Card Cage','Folder':' ', 'DisplayName':'M68MMCC05','Level0':'Development Systems','Level1':'Hardware'}
+
 Micromodule Card Cage
 =====================
 

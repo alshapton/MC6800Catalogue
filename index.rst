@@ -88,5 +88,4 @@ More information about document statuses can be found here :ref:`glossary_docume
    Documents/Hardware/ICs/index
    Documents/Hardware/Other/index
    Software/index
-   ForSale/index
 

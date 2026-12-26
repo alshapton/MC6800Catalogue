@@ -2,7 +2,7 @@
 
 .. _DS-MC6801-03-03NR:
 
-.. #Metadata {'Product':'Microcomputer/Microprocessor (MCU/MPU) (MC6801/MC6803/MC6803NR)','Folder': ' ','Comments':''}
+.. #Metadata {'Product':'Microcomputer/Microprocessor (MCU/MPU) (MC6801/MC6803/MC6803NR)','Folder': ' ','DisplayName':'MC6801/MC6803/MC6803NR','Level0':'DataSheets','Level1':'Integrated Circuits','ProductionDate':'1981','DocumentStatus':'confirminfo'}
 
 Microcomputer/Microprocessor (MCU/MPU) (MC6801/MC6803/MC6803NR)
 ===============================================================

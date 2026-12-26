@@ -2,6 +2,8 @@
 
 .. _M68SDT2-SX:
 
+.. #Metadata {'Product':'M68SDT2-SX EXORciser II Development System 220V with No Memory','Folder':'', 'DisplayName':'M68SDT2-SX','Level0':'Development Systems','Level1':'Development Systems'}
+
 EXORciser II Development System 220V without Memory
 ===================================================
 

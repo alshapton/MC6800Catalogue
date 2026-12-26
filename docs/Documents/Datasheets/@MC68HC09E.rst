@@ -3,6 +3,7 @@
 .. _DS-MC68HC09E:
 
 .. #Metadata {'Product':'MC68HC09 8-bit HCMOS Microprocessor Unit','Folder': 'None','Comments':''}
+.. #Metadata {'Product':'MC68HC09 8-bit HCMOS Microprocessor Unit','Folder': 'None','Level0':'DataSheets','Level1':'Integrated Circuits','ProductionDate':'1984','DocumentStatus':'preliminaryinfo','DisplayName':'MC68HC09E'}
 
 8-bit HCMOS Microprocessor Unit
 ===============================

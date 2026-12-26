@@ -2,7 +2,7 @@
 
 .. _DS-M68SXS:
 
-.. #Metadata {'Product':'M68SXS EXORterm 200 Datasheet','Folder': '2'}
+.. #Metadata {'Product':'M68SXS EXORterm 200 Datasheet','Folder': '2','Level0':'DataSheets','Level1':'Development Systems','DisplayName':'M68SXS','DocumentStatus':'confirminfo','ProductionDate':'December 1977'}
 
 M68SXS EXORterm 200
 ===================

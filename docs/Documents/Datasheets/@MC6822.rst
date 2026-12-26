@@ -2,7 +2,7 @@
 
 .. _MC6822:
 
-.. #Metadata {'Product':'MC6822 Industrial Interface Adapter','Folder': 'None'}
+.. #Metadata {'Product':'MC6822 Industrial Interface Adapter','Folder':'None', 'DisplayName':'MC6822','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'preliminaryinfo','ProductionDate':'1981'}
 
 MC6822 Industrial Interface Adapter
 ===================================

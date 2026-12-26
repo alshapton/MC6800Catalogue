@@ -2,7 +2,7 @@
 
 .. _DS-MCM6810:
 
-.. #Metadata {'Product':'MCM6810 128 x 8-Bit Static Random Access Memory','Folder': ' ','Comments':''}
+.. #Metadata {'Product':'MCM6810 128 x 8-Bit Static Random Access Memory','Folder': ' ','DisplayName':'MC6810','Level0':'DataSheets','DocumentStatus':'advanceinfo','Level1':'Integrated Circuits'}
 
 MCM6810 128 x 8-Bit Static Random Access Memory
 ===============================================

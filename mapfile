@@ -35,9 +35,9 @@
     :ref:`Course Notes Page<M6800CNP>`,""
     :ref:`EDUCATOR-II Brochure<EDUCATOR-II-BROCHURE>`,""
     :ref:`M6800 Evaluation Kit II Brochure<MEK6800D2-EVAL-KIT-BROCHURE>`,""
-    :ref:`M68MM01B1A Monoboard Microcomputer Module Datasheet<DS-M68MM01B1A>`,""
-    :ref:`M68MM01D Monoboard Microcomputer Module Datasheet<DS-M68MM01D>`,""
-    :ref:`M68MM07 Quad Communications Micromodule Datasheet<DS-M68MM07>`,""
+    :ref:`M68MM01B1A Monoboard Microcomputer Module Datasheet<DS-M68MM01B1A>`,"Issue B"
+    :ref:`M68MM01D Monoboard Microcomputer Module Datasheet<DS-M68MM01D>`,"Issue A"
+    :ref:`M68MM07 Quad Communications Micromodule Datasheet<DS-M68MM07>`,"Issue A"
     :ref:`M68SXS EXORterm 200<DS-M68SXS>`,""
     :ref:`MC6829 Memory Management Unit<MC6829>`,""
     :ref:`MC6850 (1 Mhz)/MC68A50 (1.5 Mhz)/MC68B50 (2 Mhz) Asynchronous Communications Interface Adapter Datasheet<MC6850.1>`,""
@@ -151,6 +151,7 @@
    :widths: 60,40
 
     :ref:`M6809 Resident Pascal Compiler and Interpreter Users Guide<M6809PASC(D2)>`,""
+    :ref:`MDOS Linking Loader Reference Manual<M68LLD(D4)>`,""
 
 
 

@@ -2,6 +2,8 @@
 
 .. _M68DIM1:
 
+.. #Metadata {'Product':'M68DIM1','Name':'M68DIM1 Display Interface Module 1','Folder':' ', 'DisplayName':'M68DIM1','Level0':'Development Systems','Level1':'Hardware'}
+
 M68DIM1 Display Interface Module 1
 ==================================
 

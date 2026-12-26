@@ -2,7 +2,7 @@
 
 .. _M68MM15C:
 
-.. #Metadata {'Product':'M68MM15C Micromodule 15C High Level D/A module','Folder': 'Hardware'}
+.. #Metadata {'Product':'M68MM15C Micromodule 15C High Level D/A module','Folder':'Hardware', 'DisplayName':'M68MM15C','Level0':'Development Systems','Level1':'Micromodules'}
 
 M68MM15C Micromodule 15C High Level D/A module
 ==============================================

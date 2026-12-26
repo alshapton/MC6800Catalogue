@@ -2,6 +2,8 @@
 
 .. _M68SDT2-SM:
 
+.. #Metadata {'Product':'M68SDT2-SM EXORciser II Development System 220V with Static Memory (32K)','Folder':'', 'DisplayName':'M68SDT2-SM','Level0':'Development Systems','Level1':'Development Systems'}
+
 EXORciser II Development System 220V with Static Memory (32K)
 ==============================================================
 

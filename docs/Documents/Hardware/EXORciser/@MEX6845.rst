@@ -2,6 +2,8 @@
 
 .. _MEX6845:
 
+.. #Metadata {'Product':'CRT Controller Module','Folder':' ', 'DisplayName':'MEX6845','Level0':'Development Systems','Level1':'EXORciser Options'}
+
 CRT Controller Module
 =====================
 

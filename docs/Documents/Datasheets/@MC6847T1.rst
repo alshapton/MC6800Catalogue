@@ -2,7 +2,7 @@
 
 .. _MC6847T1:
 
-.. #Metadata {'Product':'MC6847T1 Video Display Generator (VDG)','Folder': 'None'}
+.. #Metadata {'Product':'MC6847T1 Video Display Generator (VDG)','Folder': 'None', 'DisplayName':'MC6847T1','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'confirminfo','ProductionDate':'1985'}
 
 MC6847T1 Video Display Generator (VDG)
 ======================================

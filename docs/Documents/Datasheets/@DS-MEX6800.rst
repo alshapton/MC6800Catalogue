@@ -2,7 +2,8 @@
 
 .. _MEX6800:
 
-.. #Metadata {'Product':'EXORciser MPU Module Datasheet','Folder': 'None'}
+.. #Metadata {'Product':'EXORciser MPU Module Datasheet','Folder': 'None','Level0':'DataSheets','Level1':'Modules','DisplayName':'MEX6800','DocumentStatus':'advanceinfo'}
+
 
 EXORciser MPU Module Datasheet
 ==============================

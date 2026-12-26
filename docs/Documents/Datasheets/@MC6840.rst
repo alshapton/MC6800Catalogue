@@ -2,7 +2,7 @@
 
 .. _MC6840:
 
-.. #Metadata {'Product':'Programmable Timer Module (PTM)','Folder': 'None'}
+.. #Metadata {'Product':'Programmable Timer Module (PTM)','Folder': 'None', 'DisplayName':'MC6840','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'confirminfo'}
 
 Programmable Timer Module (PTM)
 ===============================

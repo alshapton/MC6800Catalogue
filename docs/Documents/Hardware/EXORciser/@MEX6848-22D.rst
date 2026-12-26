@@ -2,7 +2,7 @@
 
 .. _MEX6848-22D:
 
-.. #Metadata {'Product':'48K Dynamic RAM Module with parity','Folder': '','Comments':''}
+.. #Metadata {'Product':'48K Dynamic RAM Module with parity','Folder':' ', 'DisplayName':'MEX6848-22D','Level0':'Development Systems','Level1':'Memory Expansions'}
 
 48K Dynamic RAM Module with parity
 ==================================

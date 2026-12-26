@@ -3,7 +3,7 @@
 Timeline
 ========
 
-This is the timeline of acquisitions (as at 29-11-2026).
+This is the timeline of acquisitions (as at 22-12-2026).
 
 .. csv-table::
    :header: "Date","Product" 
@@ -226,3 +226,4 @@ This is the timeline of acquisitions (as at 29-11-2026).
    2026-09-02,:ref:`MDOS Linking Loader Reference Manual <M68LLD(D4)>`
    2026-11-16,:ref:`M6800 Resident MPL Compiler Reference Manual <M68MPLR(D)>`
    2026-11-26,:ref:`EXBUG Monitor V1.1 <EXBUG_1_1>`
+   2026-11-28,:ref:`MEX68WW Universal Wirewrap Module <MEX68WW>`

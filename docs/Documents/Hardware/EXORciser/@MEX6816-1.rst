@@ -2,6 +2,8 @@
 
 .. _MEX6816-1:
 
+.. #Metadata {'Product':'MEX6816-1 16K Dynamic RAM Module','Folder':' ', 'DisplayName':'MEX6816-1','Level0':'Development Systems','Level1':'Memory Expansions'}
+
 MEX6816-1 16K Dynamic RAM Module
 ================================
 

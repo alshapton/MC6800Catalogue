@@ -2,7 +2,7 @@
 
 .. _DS-MC6820-MAY75:
 
-.. #Metadata {'Product':'Peripheral Interface Adapter (PIA) (Advance Information May 1975)','Folder': '<SYSREF>','Comments':''}
+.. #Metadata {'Product':'Peripheral Interface Adapter (PIA)','Folder': 'None','DisplayName':'MC6820','Level0':'DataSheets','Level1':'Integrated Circuits','ProductionDate':'1975','DocumentStatus':'advanceinfo','Comments':':ref:`M6800 Systems Reference and Data Sheets <SYSREF>`'}
 
 Peripheral Interface Adapter (PIA) (Advance Information May 1975)
 =================================================================

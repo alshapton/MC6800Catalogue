@@ -2,7 +2,7 @@
 
 .. _MC6829:
 
-.. #Metadata {'Product':'MC6829 Memory Management Unit','Folder': '2'}
+.. #Metadata {'Product':'MC6829 Memory Management Unit','Folder':'2', 'DisplayName':'MC6829','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'advanceinfo'}
 
 MC6829 Memory Management Unit
 =============================

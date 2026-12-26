@@ -2,7 +2,7 @@
 
 .. _M68MMCC10:
 
-.. #Metadata {'Product':'M68MMCC10','Name':'Card Cage (10 Card)','Folder': 'Hardware'}
+.. #Metadata {'Product':'M68MMCC10','Name':'Card Cage (10 Card)','Folder':'Hardware', 'DisplayName':'M68MMCC10','Level0':'Development Systems','Level1':'Hardware','Comments':'|2ndsource| Micro Industries'}
 
 Card Cage (10 Card)
 ===================

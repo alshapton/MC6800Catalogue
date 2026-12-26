@@ -2,6 +2,8 @@
 
 .. _M68PP1:
 
+.. #Metadata {'Product':'M68PP1','Name':'Electro-sensitive paper for MPR Printer','Folder':' ', 'DisplayName':'M68PP1','Level0':'Development Systems','Level1':'Hardware'}
+
 Electro-sensitive paper for MPR Printer
 =======================================
 

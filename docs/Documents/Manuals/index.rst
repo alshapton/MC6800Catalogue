@@ -18,7 +18,7 @@ Reference Manuals
    ":ref:`N/A <M6800EXORUG>`","M6800 EXORciser User's Guide","First Edition 1975"
    ":ref:`N/A <M6800EXORUG.2>`","M6800 EXORciser User's Guide","Second Edition 1975"
    ":ref:`M68SDT1(D1) <M68SDT1(D1)>`","M6800 EXORciser/EXORciser I/EXORciser IA Users Guide",""
-   ":ref:`N/A <EXORCISER-II-UG>`","EXORciser II Users Guide","Number undecipherable"
+   ":ref:`M68SDT2(D3) <M68SDT2(D3)>`","M6800 EXORciser II Users Guide",""
    ":ref:`M68EBS(D1) <M68EBS(D1)>`","EXORbus Specification Manual","First Edition December 1981"
    ":ref:`MEK6802D5(D2) <MEK6802D5(D2)>`","MEK6802D5 Microcomputer Evaluation Board User's Manual","Second Edition 1980"
    ":ref:`MEK6800D1 <MEK6800D1>`","Assembly Instructions M6800 Design Evaluation Kit","1975"

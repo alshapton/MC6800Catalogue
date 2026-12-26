@@ -2,6 +2,8 @@
 
 .. _M68SETDS351:
 
+.. #Metadata {'Product':'Motorola Exorset 30 Model M6809 DS35','Folder':'', 'DisplayName':'M68SETDS351','Level0':'Development Systems','Level1':'Development Systems'}
+
 Motorola Exorset 30 Model M6809 DS35 (M68SETDS351)
 ==================================================
 

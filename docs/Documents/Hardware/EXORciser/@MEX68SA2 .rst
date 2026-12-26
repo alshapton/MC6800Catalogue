@@ -2,6 +2,8 @@
 
 .. _MEX68SA2:
 
+.. #Metadata {'Product':'Systems Analyser II','Folder':' ', 'DisplayName':'MEX68SA2','Level0':'Development Systems','Level1':'EXORciser Options',"Comments":"Monitoring, Analyzing and trouble-shooting MC6809 Microprocessor Systems"}
+
 Systems Analyser II
 ===================
 

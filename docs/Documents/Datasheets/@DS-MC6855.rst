@@ -2,7 +2,7 @@
 
 .. _DS-MC6855:
 
-.. #Metadata {'Product':'MC6855 Serial Direct Memory Access Processor','Folder': ' ','Comments':''}
+.. #Metadata {'Product':'MC6855 Serial Direct Memory Access Processor','Folder': ' ','DisplayName':'MC6855','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'advanceinfo,cancelled','ProductionDate':'May 1981','Comments':'This product was Cancelled.'}
 
 MC6855 Serial Direct Memory Access Processor
 ============================================

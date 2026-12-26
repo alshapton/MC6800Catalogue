@@ -2,7 +2,7 @@
 
 .. _DS-MC6800-MAY75:
 
-.. #Metadata {'Product':'8-Bit Microprocessing Unit (Advance Information May 1975)','Folder': '<SYSREF>','Comments':''}
+.. #Metadata {'Product':'8-Bit Microprocessing Unit (Advance Information May 1975)','Folder': '<SYSREF>','DisplayName':'MC6800','Comments':':ref:`M6800 Systems Reference and Data Sheets <SYSREF>`','ProductionDate':'May 1975','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'advanceinfo'}
 
 8-Bit Microprocessing Unit (Advance Information May 1975)
 =========================================================

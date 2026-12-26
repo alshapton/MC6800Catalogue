@@ -2,7 +2,7 @@
 
 .. _MEX6800-1:
 
-.. #Metadata {'Product':'MEX6800-1 M6800 MPU Module','Folder': 'Hardware'}
+.. #Metadata {'Product':'MEX6800-1 M6800 MPU Module','Folder':'Hardware', 'DisplayName':'MEX6800-1','Level0':'Development Systems','Level1':'EXORciser Options'}
 
 MEX6800-1 M6800 MPU Module
 ==========================

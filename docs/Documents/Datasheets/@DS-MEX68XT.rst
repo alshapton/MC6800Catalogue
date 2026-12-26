@@ -2,7 +2,7 @@
 
 .. _DS-MEX68XT:
 
-.. #Metadata {'Product':'Extender Module','Folder': 'None'}
+.. #Metadata {'Product':'Extender Module','Folder': 'None','Level0':'DataSheets','Level1':'Modules','DisplayName':'MEX68XT','DocumentStatus':'advanceinfo'}
 
 Extender Module
 ===============

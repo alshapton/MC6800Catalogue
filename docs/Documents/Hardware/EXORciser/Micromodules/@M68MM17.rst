@@ -2,7 +2,7 @@
 
 .. _M68MM17:
 
-.. #Metadata {'Product':'M68MM17 Micromodule 17 6809 Monoboard Microcomputer','Folder': ' '}
+.. #Metadata {'Product':'M68MM17 Micromodule 17 6809 Monoboard Microcomputer','Folder':' ', 'DisplayName':'M68MM17','Level0':'Development Systems','Level1':'Micromodules'}
 
 M68MM17 Micromodule 17 6809 Monoboard Microcomputer
 ===================================================

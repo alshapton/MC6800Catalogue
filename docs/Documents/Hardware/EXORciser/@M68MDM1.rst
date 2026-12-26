@@ -2,6 +2,8 @@
 
 .. _M68MDM1:
 
+.. #Metadata {'Product':'M68MDM1','Name':'5-inch Display Monitor','Folder':' ', 'DisplayName':'M68MDM1','Level0':'Development Systems','Level1':'Hardware'}
+
 5-inch Display Monitor
 ======================
 

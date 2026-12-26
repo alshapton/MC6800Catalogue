@@ -28,9 +28,9 @@
 
     :ref:`Autonomous Development System (French) Datasheet <DS-M68ADS1-FRENCH>`,""
     :ref:`Autonomous Development System Datasheet <DS-M68ADS1>`,""
-    :ref:`M68MM01B1A Monoboard Microcomputer Module Datasheet <DS-M68MM01B1A>`,""
-    :ref:`M68MM01D Monoboard Microcomputer Module Datasheet <DS-M68MM01D>`,""
-    :ref:`M68MM07 Quad Communications Micromodule Datasheet <DS-M68MM07>`,""
+    :ref:`M68MM01B1A Monoboard Microcomputer Module Datasheet <DS-M68MM01B1A>`,"Issue B"
+    :ref:`M68MM01D Monoboard Microcomputer Module Datasheet <DS-M68MM01D>`,"Issue A"
+    :ref:`M68MM07 Quad Communications Micromodule Datasheet <DS-M68MM07>`,"Issue A"
     :ref:`M68SXS EXORterm 200 Datasheet <DS-M68SXS>`,""
     :ref:`MC6829 Memory Management Unit <MC6829>`,""
     :ref:`MC6850 Datasheet <MC6850>`,""
@@ -133,17 +133,6 @@
     :ref:`MPUEvaluationBoard <MPU_EVALUATION_BOARD>`,""
 
 
-.. _Honeywell_Data_Dystens_map_reference:
-
-.. rubric:: Folder Honeywell Data Dystens
-
-.. csv-table::
-   :header: "Name","Comments"
-   :widths: 60,40
-
-    :ref:`M68LLD(D4) <M68LLD(D4)>`,""
-
-
 .. _Honeywell_Data_Systems_map_reference:
 
 .. rubric:: Folder Honeywell Data Systems
@@ -152,7 +141,8 @@
    :header: "Name","Comments"
    :widths: 60,40
 
-    :ref:`@M6809PASC(D2) <M6809PASC(D2)>`,""
+    :ref:`M6809PASC(D2) <M6809PASC(D2)>`,""
+    :ref:`M68LLD(D4) <M68LLD(D4)>`,""
 
 
 .. _LOCAL_map_reference:
@@ -190,7 +180,7 @@
    :widths: 60,40
 
     :ref:`M6800 Co-Resident Software Datasheet <DS-M6800ResSoftware>`,""
-    :ref:`M6800 Cross Assembler DataSheet <DS-M68SAM>`,""
+    :ref:`M6800 Cross Assembler Datasheet <DS-M68SAM>`,""
     :ref:`M6800 Resident Macro Asembler and Linkage Editor Datasheet <DS-M68ASMR020>`,""
     :ref:`M6800 Simulator Datasheet <DS-M68EML>`,""
     :ref:`MPL Compiler Datasheet <DS-MPL-COMPILER>`,""

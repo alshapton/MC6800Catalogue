@@ -2,7 +2,7 @@
 
 .. _M68MM15BEX:
 
-.. #Metadata {'Product':'M68MM15BEX Micromodule 15BEX Low Level Expander module','Folder': 'Hardware'}
+.. #Metadata {'Product':'M68MM15BEX Micromodule 15BEX Low Level Expander module','Folder':'Hardware', 'DisplayName':'M68MM15BEX','Level0':'Development Systems','Level1':'Micromodules'}
 
 M68MM15BEX Micromodule 15BEX Low Level Expander module
 ======================================================

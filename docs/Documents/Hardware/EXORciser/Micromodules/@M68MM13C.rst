@@ -2,6 +2,8 @@
 
 .. _M68MM13C:
 
+.. #Metadata {'Product':'Micromodule 13C Optically-isolated Digital Input (24 voltage input channels)','Folder':' ', 'DisplayName':'M68MM13C','Level0':'Development Systems','Level1':'Micromodules'}
+
 Micromodule 13C Optically-isolated Digital Input (24 voltage input channels)
 ============================================================================
 

@@ -2,7 +2,7 @@
 
 .. _DS-M68MM01D:
 
-.. #Metadata {'Product':'M68MM01D Monoboard Microcomputer Module Datasheet','Folder': '2','Level0':'DataSheets','Level1':'Modules'}
+.. #Metadata {'Product':'M68MM01D Monoboard Microcomputer Module Datasheet','Folder': '2','Level0':'DataSheets','Level1':'Modules','DisplayName':'M68MM01D','DocumentStatus':'advanceinfo','ProductionDate':'1979','Comments':'Issue A'}
 
 M68MM01D Monoboard Microcomputer Module Datasheet
 =================================================

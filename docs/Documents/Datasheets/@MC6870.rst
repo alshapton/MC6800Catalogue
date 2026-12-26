@@ -2,7 +2,7 @@
 
 .. _MC6870-71:
 
-.. #Metadata {'Product':'MC6870-71 Two-Phase Microprocessor Clock','Folder': 'None'}
+.. #Metadata {'Product':'MC6870-71 Two-Phase Microprocessor Clock','Folder': 'None', 'DisplayName':'MC6870-71','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'confirminfo'}
 
 MC6870-71 Two-Phase Microprocessor Clock
 ========================================

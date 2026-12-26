@@ -2,7 +2,7 @@
 
 .. _M68DTTU2B:
 
-.. #Metadata {'Product':'220 Volt Table Top EXORciser 1 with USEB','Folder': 'None'}
+.. #Metadata {'Product':'220 Volt Table Top EXORciser 1 with USEB','Folder':'', 'DisplayName':'M68DTTU2B','Level0':'Development Systems','Level1':'Development Systems'}
 
 220 Volt Table Top EXORciser 1 with USEB
 ========================================

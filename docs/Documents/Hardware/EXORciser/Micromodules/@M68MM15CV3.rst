@@ -2,6 +2,8 @@
 
 .. _M68MM15CV3:
 
+.. #Metadata {'Product':'High·Level Voltage D/A Module Three·channel 12-bit digital-to-analog converter','Folder':' ', 'DisplayName':'M68MM15CV3','Level0':'Development Systems','Level1':'Micromodules'}
+
 High-Level Voltage D/ A Module Three-channel 12-bit digital-to-analog converter
 ===============================================================================
 

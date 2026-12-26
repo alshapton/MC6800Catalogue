@@ -2,7 +2,7 @@
 
 .. _MC68701:
 
-.. #Metadata {'Product':'MC68701 Microcomputer Unit','Folder': 'None'}
+.. #Metadata {'Product':'MC68701 Microcomputer Unit','Folder': 'None', 'DisplayName':'MC68701','Level0':'DataSheets','Level1':'Integrated Circuits','DocumentStatus':'advanceinfo'}
 
 MC68701 Microcomputer Unit
 ==========================

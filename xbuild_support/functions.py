@@ -1,4 +1,57 @@
 
+def do_index_category(path_component,index_category,DB,XBS,OSSEP,postfile,index_file):
+    from .db import read_db,do_get_artefacts_for_flder
+    FILE='docs' + OSSEP + 'Documents'+OSSEP+path_component.capitalize()+OSSEP+index_file
+    with open(FILE, "w") as f:
+        f.write('.. _'+ index_category.lower() + ' page:\n\n')
+        f.write(index_category + '\n')
+        f.write('=' * len(index_category) + '\n\n')
+
+        statement="SELECT Level0,Level1,Level2 FROM category where Level0 = '" + index_category + "'  order by Level0,Level1,Level2 ;"
+        output = read_db(statement,DB)
+        for row in output:
+            Level0=row["Level0"] or ""
+            Level1=row["Level1"] or ""
+            Level2=row["Level2"] or ""
+            
+            f.write('\n\n.. rubric:: '+ Level1 + '\n\n')
+            f.write('.. csv-table::\n')
+            f.write('   :header: "Part","Name","Status","Date","Comments"\n')
+            f.write('   :widths: 30,37,7,15,22\n\n')
+            statement="SELECT * FROM documents where Level0 = '" + Level0 + "' and Level1 = '" + Level1 + "'  and Level2 = '" + Level2 + "' order by document ;"
+            products_output = read_db(statement,DB)
+            for product in products_output:
+                stat = product["status"]
+                if len(stat) > 0: 
+                    stat = '|' + stat + '| '
+                else: 
+                    stat = ''
+                stat = stat.replace('||','|')
+
+                dstatus = product["DocumentStatus"]
+                if len(dstatus) > 0: 
+                    dstatus = '"|' + dstatus + '|"'
+                else: 
+                    dstatus = ''  
+                dstatus = dstatus.replace(',','| |')
+
+                displayname=product["document"]
+                if len(product["DisplayName"]) > 0:    
+                    displayname=product["DisplayName"]
+
+                out_line = '   "' + stat + ':ref:`' + displayname + ' <' + product["tag"] + '>`","' + product["name"] + '",' + dstatus + ',"' + product["ProductionDate"] + '","' + product["comments"]+'"' + '\n'
+                f.write(out_line.replace(',,',',"",'))
+        
+
+        if len(postfile) > 0:
+            f.write('\n\n\n')
+            # Concatenate any post-file here
+            with open(XBS + OSSEP + postfile, "r", encoding="utf-8") as app:
+                markdown_data = app.read()
+            f.write(markdown_data + '\n')
+    f.close
+
+
 def produce_other_snippets_files(IC_LOCATIONS,OSSEP,DB,XBS):
     from .fom import do_get_folders,do_get_others
     from .db import read_db,do_get_artefacts_for_flder
@@ -138,7 +191,7 @@ def produce_ic_snippets_files(IC_LOCATIONS,OSSEP,DB,XBS):
                         widths=columns[0].replace('[','').replace(']','').replace(' ','')
                         outputfile=SOURCE + row["storage"].replace(' ','_') + '.Drawer_' + sb_drawer.split('-')[1] + '.snippet'
                         with open(outputfile,"w") as opf:
-                            print(widths,columns[0])
+                            #print(widths,columns[0])
 
                             label='\n\n.. _'+row["storage"].replace(' ','_') + '_Drawer_' + sb_drawer.split('-')[1]+':\n'
                             opf.write(label)
@@ -249,7 +302,7 @@ def construct_drawer_ref(st, drawer):
 def construct_drawer_reference(st, drawer):
     return ':ref:`' + str(st).replace(" ","") + "Drawer" + str(drawer) + '`'
 
-def get_cols_for_drawer(st,dr,rw, info):
+def get_cols_for_drawer(st,dr, info):
     import ast
     l=ast.literal_eval(str(info))
     for j in l['Storage']:
@@ -330,7 +383,7 @@ def convert_MMM_to_MM(month: str) -> str:
 #    return month
 
 # DO SETUP OF ICONS
-def setup_icons(OSSEP,XBS,CONFPY,CONVENTIONSFILENAME,mediaincfilename):
+def setup_icons(OSSEP,XBS,CONFPY,CONVENTIONSFILENAME,mediaincfilename,changelogfilename):
 
     import tomllib
     from .file_utilities import copy_and_replace as copy_and_replace
@@ -372,6 +425,16 @@ def setup_icons(OSSEP,XBS,CONFPY,CONVENTIONSFILENAME,mediaincfilename):
         for icon in data["icons"]:
             if (icon["tag"] == "media"):
                 newfile.write("   |"+icon["name"].strip()+"|, " + '"' + icon["desc"]+'"\n')
+
+    with open(changelogfilename, 'w') as newfile:
+        newfile.write('.. rubric:: The symbols used in the notes are as follows:\n\n')
+        newfile.write('.. csv-table::\n\n')
+        
+        for icon in data["icons"]:
+            if (icon["tag"] == "changelog"):
+                newfile.write("   |"+icon["name"].strip()+"|, " + '"' + icon["desc"]+'"\n')
+    
+    return data
 
 def update_carousel(CAROUSEL,SUFFIX):
     import ast

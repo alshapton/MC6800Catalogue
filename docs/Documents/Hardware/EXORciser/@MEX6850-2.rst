@@ -2,6 +2,8 @@
 
 .. _MEX6850-2:
 
+.. #Metadata {'Product':'ACIA SSDA Module II','Folder':' ', 'DisplayName':'MEX6850-2','Level0':'Development Systems','Level1':'EXORciser Options'}
+
 ACIA SSDA Module II
 ===================
 

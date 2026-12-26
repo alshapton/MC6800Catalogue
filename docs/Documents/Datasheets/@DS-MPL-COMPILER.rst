@@ -2,7 +2,7 @@
 
 .. _DS-MPL-COMPILER:
 
-.. #Metadata {'Product':'MPL Compiler Datasheet','Folder': 'M6800 Microcomputer System Support Products'}
+.. #Metadata {'Product':'MPL Compiler Datasheet','Folder': 'M6800 Microcomputer System Support Products','Level0':'DataSheets','Level1':'Development Systems','DisplayName':'MPL Compiler','DocumentStatus':'advanceinfo','ProductionDate':'1976'}
 
 MPL Compiler Datasheet
 ======================
